@@ -102,10 +102,19 @@ FAQ = [
 STEPS = [
     ("상담 신청", "신청서나 전화, 카카오톡으로 관심 모델을 알려주세요. 프로모션 대상 모델인지 함께 확인해 드립니다."),
     ("모델, 사이즈 확정", "타실 길과 몸에 맞춰 모델과 사이즈를 정합니다. 이때 그 모델의 빌드 크레딧 금액이 정해집니다."),
-    ("부품 고르기", "대상 브랜드 부품 가운데 크레딧 안에서 업그레이드할 부품을 고릅니다. 구성 예를 참고하셔도 좋습니다."),
+    ("부품 고르기", "대상 브랜드 부품 가운데 크레딧 안에서 업그레이드할 부품을 고릅니다. 구성 예를 참고하셔도 좋습니다.",
+     ("https://rubiworkshop.com/lookbook", "루비워크샵 룩북 보기")),
     ("견적서 확인", "부품은 정가로 적히고, 아래에 빌드 크레딧이 따로 차감됩니다. 크레딧을 넘는 금액만 더해집니다."),
     ("빌드, 출고", "루비워크샵에서 조립과 점검, 최종 피팅을 마친 뒤 자전거를 인도합니다."),
 ]
+
+def step_link(s):
+    """Optional link under a step: (title, text, (href, label))."""
+    if len(s) < 3:
+        return ""
+    href, label = s[2]
+    return f'<a class="link" href="{href}" data-ga="promo-lookbook">{label}</a>'
+
 
 TABS = [("overview", "개요"), ("models", "대상 모델"), ("build-credit", "빌드 크레딧"), ("how", "사용 방법"),
         ("brands", "대상 브랜드"), ("examples", "구성 예"), ("terms", "유의사항"), ("faq", "자주 묻는 질문")]
@@ -267,7 +276,7 @@ def sec_credit(p):
 
 def sec_how(p):
     items = "\n        ".join(
-        f'<li><p class="n">{i:02d}</p><h3>{t}</h3><p>{d}</p></li>' for i, (t, d) in enumerate(STEPS, 1))
+        f'<li><p class="n">{i:02d}</p><h3>{s[0]}</h3><p>{s[1]}</p>{step_link(s)}</li>' for i, s in enumerate(STEPS, 1))
     return f"""<section id="how" class="tint">
     <div class="wrap sec">
       <div class="hd">
