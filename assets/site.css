@@ -370,3 +370,37 @@ footer .copy{grid-column:1/-1;font-size:12px;color:var(--muted);border-top:1px s
 .terms{margin:0;padding-left:20px;display:grid;gap:10px;max-width:80ch;color:var(--muted);font-size:14px;line-height:22px}
 @media (max-width:599px){.promo-table table{min-width:0}.promo-table tr > :nth-child(2){display:none}}
 .olist .link{display:inline-block;margin-top:12px}
+/* ---- highlight builds with numbered part hotspots (/promotion/) ---- */
+.hl-build + .hl-build{margin-top:96px}
+.hl-fig{margin:0}
+.hl-t{font-size:24px;line-height:30px;letter-spacing:-0.8px;font-weight:400;margin:6px 0 16px}
+.hl-t .sub{font-size:inherit}
+.promo-hl .go{display:inline-block;margin-top:16px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+a.hot{text-decoration:none}
+a.hot:hover,a.hot:focus-visible{background:var(--accent);color:#fff;box-shadow:none;outline:none}
+@media (max-width:599px){.hl-fig .hot{width:26px;height:26px;font-size:12px}}
+.hl-parts{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr;column-gap:32px;border-top:1px solid var(--line)}
+@media (min-width:700px){.hl-parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.hl-parts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hl-parts a{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:10px;padding:14px 0 16px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;height:100%;box-sizing:border-box}
+.hl-parts .n{grid-row:span 2;font-size:12px;line-height:22px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hl-parts .t{font-size:15px;line-height:22px;letter-spacing:-0.3px}
+.hl-parts .s{font-size:13px;line-height:19px;color:var(--muted)}
+.hl-parts a:hover .n,.hl-parts a:focus-visible .n{color:var(--accent)}
+.hl-parts a:hover .t,.hl-parts a:focus-visible .t{text-decoration:underline;text-underline-offset:4px}
+/* zoom viewer (built by site.js) */
+.zv{position:fixed;inset:0;z-index:200;background:#0c0c0c;color:#fafaf9;display:none;grid-template-rows:minmax(0,1fr) auto}
+.zv.open{display:grid}
+.zv .stage{position:relative;overflow:hidden;min-height:0;cursor:zoom-in}
+.zv .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .3s ease;transform-origin:50% 50%}
+.zv.zoomed .stage{cursor:zoom-out}
+.zv.zoomed .stage img{transform:scale(2.4)}
+.zv .bar{display:flex;align-items:center;gap:16px;padding:16px 24px 22px;border-top:1px solid rgba(255,255,255,.12)}
+.zv .cap{flex:1;min-width:0;display:grid;gap:2px}
+.zv .cap .n{font-size:12px;color:#a3a39e;font-variant-numeric:tabular-nums}
+.zv .cap .t{font-size:18px;line-height:24px;letter-spacing:-0.4px}
+.zv .cap .s{font-size:14px;line-height:20px;color:#c4c4bf}
+.zv .cap .h{font-size:12px;color:#8a8a85;margin-top:4px}
+.zv button{all:unset;box-sizing:border-box;cursor:pointer;width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);border-radius:50%;font-size:18px;line-height:1;color:#fafaf9;background:rgba(12,12,12,.5)}
+.zv button:hover,.zv button:focus-visible{background:#fafaf9;color:#111}
+.zv .x{position:absolute;top:16px;right:16px;z-index:2}

@@ -22,24 +22,192 @@
     "sub": "12월 프로모션",
     "desc": "이번 달 루비워크샵에서 대상 모델을 빌드하시면, 폴 컴포넌트, 화이트 인더스트리, 크리스킹, 울프투스, MKS 같은 부품으로 업그레이드하는 데 쓰실 수 있는 빌드 크레딧을 드립니다. 가격은 그대로 두고, 그만큼 더 좋은 부품으로 완성하는 방식입니다."
   },
-  "highlight": {
-    "slug": "sst-wide",
-    "brand": "아라리오",
-    "name": "동문모텔 II",
-    "ko": "몰튼 SST 와이드 룩북 빌드",
-    "eyebrow": "Highlight Build",
-    "kind": "하이라이트 빌드",
-    "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175952660&t=board",
-    "go": "룩북 보기",
-    "credit": 1500000,
-    "img": {
-      "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/b76aeab4abe50.jpg",
-      "alt": "몰튼 SST 와이드 브라이트 레드, 제주 아라리오뮤지엄 동문모텔 II 앞",
-      "w": 4032,
-      "h": 3024
-    },
-    "desc": "제주 산지천의 붉은 삼각형 건물, 아라리오뮤지엄 동문모텔 II에서 출발한 브라이트 레드 몰튼 SST 와이드. 폴 컴포넌트, 화이트 인더스트리, 울프투스, MKS로 완성한 어반 올로드 빌드입니다."
+  "highlightHead": {
+    "eyebrow": "Highlight Builds",
+    "title": "Highlight Builds",
+    "sub": "12월의 하이라이트 빌드",
+    "desc": "사진 속 번호나 아래 부품 이름을 누르시면 그 부품을 크게 보실 수 있습니다."
   },
+  "highlights": [
+    {
+      "slug": "sst-wide",
+      "brand": "아라리오",
+      "name": "동문모텔 II",
+      "ko": "몰튼 SST 와이드 룩북 빌드",
+      "eyebrow": "Lookbook 01",
+      "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175952660&t=board",
+      "go": "룩북 보기",
+      "credit": 1500000,
+      "img": {
+        "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/e76ec122381ed.jpg",
+        "alt": "카페 바 앞에 세워진 브라이트 레드 몰튼 SST 와이드 측면",
+        "w": 5952,
+        "h": 3968
+      },
+      "desc": "제주 산지천의 붉은 삼각형 건물, 아라리오뮤지엄 동문모텔 II에서 출발한 브라이트 레드 몰튼 SST 와이드. 폴 컴포넌트, 화이트 인더스트리, 울프투스, MKS로 완성한 어반 올로드 빌드입니다.",
+      "parts": [
+        {
+          "x": 35.4,
+          "y": 26.4,
+          "t": "안장",
+          "s": "베르투 아스핀 오픈",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/a58cac87ca867.jpg",
+            "alt": "베르투 아스핀 오픈 내추럴 안장"
+          }
+        },
+        {
+          "x": 57.4,
+          "y": 27.6,
+          "t": "콕핏",
+          "s": "폴 박스카 스템, 캔티 레버, 울프투스 에코 그립",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/b9c9e5c2bc2e0.jpg",
+            "alt": "폴 박스카 스템과 캔티 레버, 커비 바 콕핏"
+          }
+        },
+        {
+          "x": 61,
+          "y": 40,
+          "t": "헤드셋",
+          "s": "크리스킹 노스레드셋 레드",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/95a5eab7b03ad.jpg",
+            "alt": "아라리오뮤지엄 사인과 크리스킹 레드 헤드셋"
+          }
+        },
+        {
+          "x": 65,
+          "y": 56.8,
+          "t": "프런트 브레이크",
+          "s": "폴 미니모토 V 브레이크",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/13d667d5469a2.jpg",
+            "alt": "폴 미니모토 프런트 브레이크"
+          }
+        },
+        {
+          "x": 68,
+          "y": 68,
+          "t": "휠",
+          "s": "화이트 인더스트리 T11 허브, 벨로시티 클리프행어 406 림",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/67d25e78cb1aa.jpg",
+            "alt": "벨로시티 클리프행어 406 폴리시드 림과 빌드 부품"
+          }
+        },
+        {
+          "x": 44,
+          "y": 62.5,
+          "t": "크랭크, 페달",
+          "s": "폴 크랭크, 울프투스 드롭스탑 B, MKS XC-Ⅲ",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/8b97f62f9da69.jpg",
+            "alt": "폴 크랭크와 울프투스 드롭스탑 B 체인링, MKS 페달"
+          }
+        },
+        {
+          "x": 25.5,
+          "y": 65,
+          "t": "리어 브레이크, 허브",
+          "s": "폴 클램퍼, 화이트 인더스트리 CLD 허브",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/29fa0e51aec39.jpg",
+            "alt": "폴 클램퍼 디스크 브레이크와 화이트 인더스트리 레드 로터 락링"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "stupid-tourist",
+      "brand": "Crust",
+      "name": "Stupid Tourist",
+      "ko": "크러스트 스투피드 투어리스트 룩북 빌드",
+      "eyebrow": "Lookbook 02",
+      "go": "룩북 보기",
+      "credit": 800000,
+      "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175422092&t=board",
+      "img": {
+        "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/0a6378144ebec.jpg",
+        "alt": "콘크리트 벽 앞에 세워진 화이트 크러스트 스투피드 투어리스트 측면",
+        "w": 1920,
+        "h": 1300
+      },
+      "desc": "화이트 프레임에 퍼플 포인트를 더한 크러스트 스투피드 투어리스트. 화이트 인더스트리, 울프투스, MKS, 벨로시티로 완성한 20인치 미니벨로 빌드입니다.",
+      "parts": [
+        {
+          "x": 41.5,
+          "y": 27.5,
+          "t": "안장",
+          "s": "브룩스 B17 스탠더드",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/3458c28ab87e8.jpg",
+            "alt": "브룩스 B17 블랙 안장"
+          }
+        },
+        {
+          "x": 55.5,
+          "y": 24,
+          "t": "그립, 벨",
+          "s": "울프투스 에코 그립, 스퍼사이클 벨, 닛센 케이블",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/101f8a0831d75.jpg",
+            "alt": "울프투스 에코 그립과 스퍼사이클 벨, 닛센 퍼플 케이블"
+          }
+        },
+        {
+          "x": 64.5,
+          "y": 23.5,
+          "t": "콕핏, 헤드셋",
+          "s": "벨로오렌지 커비 바, 화이트 인더스트리 EC34 헤드셋",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/42585941dacd3.jpg",
+            "alt": "벨로오렌지 커비 바와 퍼플 헤드셋"
+          }
+        },
+        {
+          "x": 36.8,
+          "y": 59,
+          "t": "리어 브레이크",
+          "s": "시마노 알리비오, 닛센 퍼플 케이블",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/2adec2b10c76b.jpg",
+            "alt": "시마노 알리비오 리어 브레이크"
+          }
+        },
+        {
+          "x": 50.6,
+          "y": 71,
+          "t": "체인링",
+          "s": "울프투스 드롭스탑 B 46T, 퍼플 체인링 볼트",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/c4e3cf48680cc.jpg",
+            "alt": "울프투스 드롭스탑 B 체인링과 퍼플 볼트"
+          }
+        },
+        {
+          "x": 59.8,
+          "y": 70,
+          "t": "페달",
+          "s": "MKS BM-7",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/fbdc8eb490e29.jpg",
+            "alt": "MKS BM-7 실버 페달"
+          }
+        },
+        {
+          "x": 71,
+          "y": 69.4,
+          "t": "휠",
+          "s": "화이트 인더스트리 T11 허브, 벨로시티 클리프행어 406 림",
+          "img": {
+            "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/cece4212a79ee.jpg",
+            "alt": "벨로시티 클리프행어 406 림과 화이트 인더스트리 T11 허브"
+          }
+        }
+      ]
+    }
+  ],
   "focusLabel": "Minivelo",
   "focus": [
     {

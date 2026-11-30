@@ -41,10 +41,14 @@ def credit(m, p):
     return m["frame"] * p["rate"] // 100
 
 
+def highlights(p):
+    return p.get("highlights") or [p["highlight"]]
+
+
 def resolve(p):
     """Copy each model's credit onto the highlight and focus cards (same slug)."""
     by_slug = {m["slug"]: m for m in p["models"]}
-    for m in [p["highlight"]] + p["focus"]:
+    for m in highlights(p) + p["focus"]:
         if m.get("credit"):  # a lookbook build or any card with its own fixed credit
             m["byRate"] = False
             continue
@@ -189,8 +193,43 @@ def focus_label(p):
     return p.get("focusLabel") or ("Focus Models" if len(p["focus"]) > 1 else "Focus Model")
 
 
+def hl_parts(hl):
+    """Numbered hotspots on the build photo and the matching part list. Each links to its detail photo,
+    so the page works without JS; site.js opens them in the zoom viewer instead."""
+    dots, lis = [], []
+    for n, x in enumerate(hl.get("parts") or [], 1):
+        src, label = a(x["img"]["src"]), a(f'{x["t"]}, {x["s"]}')
+        attrs = (f'href="{src}" data-z="{n}" data-zt="{a(x["t"])}" data-zs="{a(x["s"])}" data-zalt="{a(x["img"].get("alt", x["t"]))}"')
+        dots.append(f'<a class="hot" {attrs} style="left:{x["x"]}%;top:{x["y"]}%" aria-label="{n}. {label}" title="{label}">{n}</a>')
+        lis.append(f'<li><a {attrs}><span class="n">{n:02d}</span><span class="t">{x["t"]}</span><span class="s">{x["s"]}</span></a></li>')
+    return "".join(dots), "\n        ".join(lis)
+
+
+def hl_build(p, hl):
+    dots, lis = hl_parts(hl)
+    im = hl["img"]
+    ratio = f' style="aspect-ratio:{im["w"]}/{im["h"]}"' if im.get("w") and im.get("h") else ""
+    href = a(hl.get("href") or "/" + hl["slug"] + "/")
+    parts = f"""
+    <ol class="hl-parts">
+        {lis}
+    </ol>""" if lis else ""
+    return f"""<article class="hl-build" id="hl-{a(hl["slug"])}" data-zoom>
+    <div class="promo-hl">
+      <figure class="plate hl-fig"{ratio}>{img(hl["img"])}{dots}</figure>
+      <div>
+        <p class="eyebrow">{hl.get("eyebrow", "Highlight Model")}</p>
+        <h3 class="hl-t">{hl["brand"]} {hl["name"]}<span class="sub">{hl["ko"]}</span></h3>
+        <p class="desc">{hl["desc"]}</p>
+        {hl_num(p, hl)}
+        <a class="go" href="{href}" data-ga="promotion-highlight-{a(hl["slug"])}">{hl.get("go", "모델 페이지 보기")}</a>
+      </div>
+    </div>{parts}
+  </article>"""
+
+
 def sec_models(p):
-    hl = p["highlight"]
+    hls = highlights(p)
     focus = "\n      ".join(model_card(m) for m in p["focus"])
     rows = [lookbook_row(l) for l in p.get("lookbook") or []]
     for m in p["models"]:
@@ -199,19 +238,15 @@ def sec_models(p):
             f'<tr><th scope="row"><a href="/{a(m["slug"])}/">{m["name"]}</a>{tier}<span class="ko">{m["ko"]}</span></th>'
             f'<td>{m["price"]}</td><td class="c">{won(credit(m, p))}{rate_tag(m, p)}</td></tr>')
     rows = "\n          ".join(rows)
+    hd = p.get("highlightHead") or {"eyebrow": "Highlight Model", "title": f'{hls[0]["brand"]} {hls[0]["name"]}', "sub": f'{p["monthLabel"]}의 하이라이트 모델, {hls[0]["ko"]}'}
+    builds = "\n\n  ".join(hl_build(p, h) for h in hls)
     return f"""<section id="models" class="wrap sec">
     <div class="hd">
-      <p class="eyebrow">{p["monthLabel"]} {hl.get("eyebrow", "Highlight Model")}</p>
-      <h2 class="title">{hl["brand"]} {hl["name"]}<span class="sub">{p["monthLabel"]}의 {hl.get("kind", "하이라이트 모델")}, {hl["ko"]}</span></h2>
+      <p class="eyebrow">{p["monthLabel"]} {hd["eyebrow"]}</p>
+      <h2 class="title">{hd["title"]}<span class="sub">{hd["sub"]}</span></h2>
+      {f'<p class="desc">{hd["desc"]}</p>' if hd.get("desc") else ""}
     </div>
-    <a class="card promo-hl" href="{a(hl.get("href") or "/" + hl["slug"] + "/")}" data-ga="promotion-highlight">
-      {plate(hl["img"])}
-      <div>
-        <p class="desc">{hl["desc"]}</p>
-        {hl_num(p, hl)}
-        <span class="go">{hl.get("go", "모델 페이지 보기")}</span>
-      </div>
-    </a>
+  {builds}
 
     <div class="hd" style="margin-top:96px">
       <p class="eyebrow">{focus_label(p)}</p>

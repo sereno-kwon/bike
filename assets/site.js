@@ -1,5 +1,5 @@
 /* bike.rubiworkshop.com shared behaviour. Every page works without this file;
-   it only adds hotspots, gallery arrows, the active model-bar tab and GA4 events. */
+   it only adds hotspots, the part zoom viewer, gallery arrows, the active model-bar tab and GA4 events. */
 (function(){
   /* Hotspots: .hot[data-f][data-x][data-y] inside a plate, paired with .flist button[data-f] */
   document.querySelectorAll('[data-hotspots]').forEach(function(root){
@@ -26,6 +26,68 @@
       c.textContent = i + ' / ' + n;
     }, { passive: true });
   });
+
+  /* Zoom viewer: [data-zoom] roots holding a[data-z] links (numbered hotspots and part lists).
+     Without JS the links simply open the detail photo. */
+  var zroots = document.querySelectorAll('[data-zoom]');
+  if (zroots.length) {
+    var zv = document.createElement('div');
+    zv.className = 'zv'; zv.setAttribute('role', 'dialog'); zv.setAttribute('aria-modal', 'true'); zv.setAttribute('aria-label', '부품 확대 보기');
+    zv.innerHTML = '<button type="button" class="x" aria-label="닫기">&times;</button><div class="stage"><img alt=""></div>' +
+      '<div class="bar"><button type="button" class="pv" aria-label="이전 부품">&larr;</button><div class="cap"><span class="n"></span><span class="t"></span><span class="s"></span><span class="h">사진을 누르면 더 크게 볼 수 있습니다</span></div><button type="button" class="nx" aria-label="다음 부품">&rarr;</button></div>';
+    document.body.appendChild(zv);
+    var zimg = zv.querySelector('img'), zst = zv.querySelector('.stage'), zcap = zv.querySelector('.cap');
+    var zitems = [], zi = 0, zlast = null;
+    function pad(n){ return (n < 10 ? '0' : '') + n; }
+    function collect(root){
+      var seen = {}, out = [];
+      root.querySelectorAll('a[data-z]').forEach(function(a){
+        var k = a.dataset.z; if (seen[k]) return; seen[k] = 1;
+        out.push({ z: +k, src: a.getAttribute('href'), t: a.dataset.zt || '', s: a.dataset.zs || '', alt: a.dataset.zalt || '' });
+      });
+      return out.sort(function(x, y){ return x.z - y.z; });
+    }
+    function show(k){
+      zi = (k + zitems.length) % zitems.length;
+      var it = zitems[zi];
+      zv.classList.remove('zoomed'); zimg.style.transformOrigin = '50% 50%';
+      zimg.src = it.src; zimg.alt = it.alt;
+      zcap.querySelector('.n').textContent = pad(it.z) + ' / ' + pad(zitems.length);
+      zcap.querySelector('.t').textContent = it.t;
+      zcap.querySelector('.s').textContent = it.s;
+    }
+    function zclose(){
+      zv.classList.remove('open', 'zoomed'); document.documentElement.style.overflow = '';
+      zimg.removeAttribute('src'); if (zlast) zlast.focus();
+    }
+    zroots.forEach(function(root){
+      root.addEventListener('click', function(e){
+        var a = e.target.closest && e.target.closest('a[data-z]');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        zitems = collect(root); zlast = a;
+        var k = 0; zitems.forEach(function(it, n){ if (it.z === +a.dataset.z) k = n; });
+        show(k); zv.classList.add('open'); document.documentElement.style.overflow = 'hidden';
+        zv.querySelector('.x').focus();
+        if (window.GA_ID && typeof gtag === 'function') gtag('event', 'image_view', { gallery: root.id || 'zoom', part: a.dataset.zt || '' });
+      });
+    });
+    function origin(e){
+      var r = zimg.getBoundingClientRect();
+      zimg.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + '% ' + ((e.clientY - r.top) / r.height * 100) + '%';
+    }
+    zst.addEventListener('click', function(e){ origin(e); zv.classList.toggle('zoomed'); });
+    zst.addEventListener('mousemove', function(e){ if (zv.classList.contains('zoomed')) origin(e); });
+    zv.querySelector('.x').addEventListener('click', zclose);
+    zv.querySelector('.pv').addEventListener('click', function(){ show(zi - 1); });
+    zv.querySelector('.nx').addEventListener('click', function(){ show(zi + 1); });
+    document.addEventListener('keydown', function(e){
+      if (!zv.classList.contains('open')) return;
+      if (e.key === 'Escape') zclose();
+      else if (e.key === 'ArrowLeft') show(zi - 1);
+      else if (e.key === 'ArrowRight') show(zi + 1);
+    });
+  }
 
   /* Model bar: highlight the tab of the section in view */
   var links = document.querySelectorAll('.tabs a[href^="#"]');
