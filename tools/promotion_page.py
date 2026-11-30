@@ -10,11 +10,19 @@ Only the month, models and credit amounts change from month to month. The build 
 terms and FAQ live here because they stay the same.
 This promotion is for customers who buy and build at Rubi Workshop. Rubi Supply dealers are not part of it.
 """
+import hashlib
 import json
+import pathlib
 
 from model_page import CONSULT, GA_ID, SITE, STORE, a, absu, btn, img, plate
 
 URL = SITE + "/promotion/"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def asset(path):
+    """Shared asset URL with a content hash, so a changed site.css/site.js is not served stale from cache."""
+    return f"{path}?v={hashlib.sha1((ROOT / path.lstrip('/')).read_bytes()).hexdigest()[:8]}"
 
 
 def won(n):
@@ -521,7 +529,7 @@ def render(p, extra_nav=""):
 {ld(p)}
 </script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="{asset("/assets/site.css")}">
 </head>
 <body data-model="promotion" style="--accent:#b5652b">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -563,7 +571,7 @@ def render(p, extra_nav=""):
   </div>
 </footer>
 
-<script src="/assets/site.js" defer></script>
+<script src="{asset("/assets/site.js")}" defer></script>
 </body>
 </html>
 """
