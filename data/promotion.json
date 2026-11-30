@@ -7,7 +7,7 @@
   "periodShort": "12.31까지",
   "seo": {
     "title": "12월 프로모션, 빌드 크레딧 | 루비워크샵 Bikes",
-    "description": "루비워크샵 12월 프로모션. 룩북 빌드 아라리오 동문모텔 II(몰튼 SST 와이드)와 몰튼 TSR 9를 루비워크샵에서 빌드하시면 고키소, 쉬몰케, THM, 폴 컴포넌트, MKS 부품에 쓰실 수 있는 빌드 크레딧을 최대 150만원까지 드립니다.",
+    "description": "루비워크샵 12월 프로모션. 룩북 빌드 아라리오 동문모텔 II(몰튼 SST 와이드)와 크러스트 스투피드 투어리스트, 몰튼 TSR 9를 루비워크샵에서 빌드하시면 고키소, 쉬몰케, THM, 폴 컴포넌트, MKS 부품에 쓰실 수 있는 빌드 크레딧을 최대 150만원까지 드립니다.",
     "ogTitle": "12월 프로모션 | 빌드 크레딧 최대 150만원",
     "og": "가격은 그대로, 부품은 한 단계 위로. 루비워크샵에서 빌드하시면 부품 업그레이드에 쓰실 수 있는 빌드 크레딧을 드립니다."
   },
@@ -148,6 +148,15 @@
       "price": "14,000,000원부터",
       "credit": 1500000,
       "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175952660&t=board"
+    },
+    {
+      "title": "Crust Stupid Tourist",
+      "model": "Crust Stupid Tourist",
+      "ko": "크러스트 스투피드 투어리스트",
+      "slug": "stupid-tourist",
+      "price": "6,498,200원부터",
+      "credit": 300000,
+      "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175422092&t=board"
     }
   ],
   "examples": [
@@ -165,7 +174,7 @@
     {
       "eyebrow": "Wheels",
       "t": "휠 업그레이드",
-      "p": "몰튼의 20인치 휠을 한 단계 위의 허브로 다시 짜는 구성입니다. 타는 느낌이 가장 크게 달라지는 부분입니다.",
+      "p": "몰튼과 크러스트 미니벨로의 20인치 휠을 한 단계 위의 허브로 다시 짜는 구성입니다. 타는 느낌이 가장 크게 달라지는 부분입니다.",
       "items": [
         "화이트 인더스트리 허브 휠 빌드",
         "또는 고키소 허브 휠 빌드"
