@@ -12,10 +12,10 @@
   },
   "hero": {
     "img": {
-      "src": "/images/straggler/wide.jpg",
-      "alt": "햇살 아래 그래블 길의 설리 스트래글러",
-      "w": 1200,
-      "h": 800
+      "src": "/images/preorder/hero-neutrino.jpg",
+      "alt": "붉은 컨테이너 앞에 세워진 옐로 벨로오렌지 뉴트리노",
+      "w": 1024,
+      "h": 683
     },
     "title": "Pre-order",
     "sub": "프리오더",
