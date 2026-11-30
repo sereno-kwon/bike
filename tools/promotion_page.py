@@ -215,7 +215,7 @@ def sec_models(p):
 
     <div class="hd" style="margin-top:96px">
       <p class="eyebrow">All Eligible Models</p>
-      <h2 class="title">모델별 빌드 크레딧<span class="sub">{p["period"]}</span></h2>
+      <h2 class="title">룩북 &amp; 모델별 빌드 크레딧<span class="sub">{p["period"]}</span></h2>
     </div>
     <div class="geo promo-table">
       <table>
@@ -225,8 +225,34 @@ def sec_models(p):
         </tbody>
       </table>
     </div>
-    <p class="gnote">{table_note(p)}</p>
+    <p class="gnote">{table_note(p)}</p>{sec_lookbook(p)}
   </section>"""
+
+
+def sec_lookbook(p):
+    """Lookbook list under the credit table, same table design. Each row links to a rubiworkshop.com/lookbook post."""
+    items = p.get("lookbook") or []
+    if not items:
+        return ""
+    rows = "\n          ".join(
+        f'<tr><th scope="row"><a href="{a(l["href"])}" data-ga="promo-lookbook-{a(l["slug"])}">{l["title"]}</a><span class="ko">{l["ko"]}</span></th>'
+        f'<td><a href="/{a(l["slug"])}/">{l["model"]}</a></td>'
+        f'<td class="c"><a href="{a(l["href"])}" data-ga="promo-lookbook-{a(l["slug"])}">룩북 보기</a></td></tr>'
+        for l in items)
+    return f"""
+
+    <div class="hd" style="margin-top:96px">
+      <p class="eyebrow">Lookbook</p>
+      <h2 class="title">룩북<span class="sub">대상 모델로 완성한 루비워크샵 빌드</span></h2>
+    </div>
+    <div class="geo promo-table">
+      <table>
+        <thead><tr><th scope="col">룩북</th><th scope="col">모델</th><th scope="col">보기</th></tr></thead>
+        <tbody>
+          {rows}
+        </tbody>
+      </table>
+    </div>"""
 
 
 def table_note(p):
