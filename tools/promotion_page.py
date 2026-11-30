@@ -184,6 +184,11 @@ def hl_num(p, hl):
     return f'<div class="num"><div class="k">빌드 크레딧</div><div class="big">{hl["credit"] // 10000}<small>만원</small></div></div>'
 
 
+def focus_label(p):
+    """Heading of the focus section. "focusLabel" in the data overrides the default Focus Model(s)."""
+    return p.get("focusLabel") or ("Focus Models" if len(p["focus"]) > 1 else "Focus Model")
+
+
 def sec_models(p):
     hl = p["highlight"]
     focus = "\n      ".join(model_card(m) for m in p["focus"])
@@ -209,8 +214,8 @@ def sec_models(p):
     </a>
 
     <div class="hd" style="margin-top:96px">
-      <p class="eyebrow">{"Focus Models" if len(p["focus"]) > 1 else "Focus Model"}</p>
-      <h2 class="title">{"Focus Models" if len(p["focus"]) > 1 else "Focus Model"}<span class="sub">함께 추천하는 모델</span></h2>
+      <p class="eyebrow">{focus_label(p)}</p>
+      <h2 class="title">{focus_label(p)}<span class="sub">함께 추천하는 모델</span></h2>
     </div>
     <div class="cards two">
       {focus}

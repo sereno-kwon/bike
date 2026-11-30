@@ -40,6 +40,7 @@
     },
     "desc": "제주 산지천의 붉은 삼각형 건물, 아라리오뮤지엄 동문모텔 II에서 출발한 브라이트 레드 몰튼 SST 와이드. 폴 컴포넌트, 화이트 인더스트리, 울프투스, MKS로 완성한 어반 올로드 빌드입니다."
   },
+  "focusLabel": "Minivelo",
   "focus": [
     {
       "slug": "tsr",
@@ -58,7 +59,7 @@
       "slug": "tsr",
       "name": "Moulton TSR 9",
       "ko": "몰튼 TSR 9",
-      "tier": "Focus",
+      "tier": "Minivelo",
       "price": "5,480,000원부터",
       "credit": 600000
     }
