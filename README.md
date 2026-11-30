@@ -19,6 +19,9 @@ tools/model_page.py   모델 페이지 템플릿 (아키타입 구조)
 tools/build.py        위 데이터로 모델 페이지, index.html 라인업·필터·구조화 데이터, 404 주소 목록, sitemap.xml을 다시 만듦
 images/<모델>/        모델 페이지 사진
 images/models/        다른 모델 카드 사진
+pre-order/index.html  프리오더 페이지 (빌드 결과물, 직접 고치지 않음)
+data/preorder.json    프리오더 원본 (기간, 결제 안내, 하이라이트·함께 받는 모델, 모델별 크레딧과 입고 예정, 대상 부품 브랜드, 구성 예)
+tools/preorder_page.py 프리오더 페이지 템플릿 (크레딧 설명, 주문 방법, 유의사항, FAQ 문구 포함)
 promotion/index.html  월별 프로모션 페이지 (빌드 결과물, 직접 고치지 않음)
 data/promotion.json   프로모션 원본 (월, 기간, 하이라이트·포커스 모델, 모델별 빌드 크레딧, 대상 부품 브랜드, 구성 예)
 tools/promotion_page.py 프로모션 페이지 템플릿 (빌드 크레딧 설명, 사용 방법, 유의사항, FAQ 문구 포함)
@@ -62,6 +65,15 @@ BMW 모토라드 월별 프로모션 페이지 구성(하이라이트 모델, �
 - 빌드하면 `promotion/index.html`, 메인 페이지 머리의 안내 띠(`<!-- build:promo -->`), sitemap.xml, 404 주소 목록이 함께 바뀝니다.
 - 프로모션이 없는 달은 `active`를 false로 둡니다. 메인 안내 띠가 빠지고 sitemap에서 제외되며 페이지는 noindex가 됩니다.
 - 빌드 크레딧 설명, 사용 방법, 유의사항, FAQ 문구는 매달 같으므로 `tools/promotion_page.py`에 있습니다.
+
+## 프리오더 (/pre-order/)
+
+월별 프로모션과 같은 구성(하이라이트 모델, 함께 받는 모델, 모델별 혜택표, 크레딧 설명, 주문 방법, 대상 브랜드, 구성 예, 유의사항, FAQ)입니다. 출시 예정 프레임셋을 입고 전에 먼저 주문하시면, 프리오더 주문서에 함께 담는 대상 브랜드 부품에 쓰실 수 있는 프리오더 크레딧을 드립니다. 월별 프로모션 빌드 크레딧과 중복되지 않습니다.
+
+- `data/preorder.json`의 period, periodShort, payment, highlight, focus, models만 바꾸고 `python3 tools/build.py`를 실행합니다.
+- 모델별 크레딧은 models의 `credit`(정액), 입고 예정은 `eta`입니다. 하이라이트·함께 받는 모델 카드는 같은 slug의 값을 가져옵니다.
+- 모델 페이지가 있는 모델은 `page: true`로 두면 링크가 걸리고, 없으면 상담 신청으로 연결됩니다. `img`가 없으면 사진 자리에 모델명과 입고 예정 시기가 나옵니다.
+- `active`가 true일 때만 메인·프로모션 머리 메뉴에 프리오더 링크가 붙고 sitemap에 들어갑니다. false면 페이지는 noindex로 남습니다.
 
 ## 라인업 수정
 

@@ -423,7 +423,7 @@ def band_for_index(p):
   </div>"""
 
 
-def render(p):
+def render(p, extra_nav=""):
     p = resolve(json.loads(json.dumps(p)))
     seo, og = p["seo"], p["hero"]["img"]
     robots = "index,follow,max-image-preview:large" if p.get("active") else "noindex,follow"
@@ -482,7 +482,7 @@ def render(p):
     </a>
     <nav class="gnav-top" aria-label="사이트">
       <a href="/">전체 모델</a>
-      <a href="/promotion/" aria-current="page">프로모션</a>
+      <a href="/promotion/" aria-current="page">프로모션</a>{"\n      " + extra_nav if extra_nav else ""}
       <a href="https://rubiworkshop.com" class="opt">rubiworkshop.com</a>
     </nav>
   </div>
