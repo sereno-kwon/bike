@@ -154,9 +154,10 @@
       "model": "Crust Stupid Tourist",
       "ko": "크러스트 스투피드 투어리스트",
       "slug": "stupid-tourist",
-      "price": "6,498,200원부터",
-      "credit": 300000,
-      "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175422092&t=board"
+      "price": "6,500,000원부터",
+      "credit": 800000,
+      "href": "https://rubiworkshop.com/lookbook/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175422092&t=board",
+      "creditSuffix": "부터"
     }
   ],
   "examples": [
