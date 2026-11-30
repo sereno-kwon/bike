@@ -31,6 +31,7 @@ def resolve(p):
         m["credit"] = src["credit"]
         m["eta"] = src.get("eta", "")
         m["page"] = src.get("page", False)
+        m.setdefault("eta", src.get("eta", ""))
     return p
 
 
@@ -43,6 +44,8 @@ def brand_names(p, n=5):
 
 
 def href(m):
+    if m.get("href"):
+        return a(m["href"])
     return f"/{a(m['slug'])}/" if m.get("page") else CONSULT
 
 
@@ -150,11 +153,13 @@ def sec_band(p):
 
 
 def go_text(m):
+    if m.get("go"):
+        return m["go"]
     return "모델 페이지 보기" if m.get("page") else "프리오더 상담 신청"
 
 
 def card_attrs(m, ga, cls="card"):
-    dc = "" if m.get("page") else " data-consult"
+    dc = "" if m.get("page") or m.get("href") else " data-consult"
     return f'class="{cls}" href="{href(m)}" data-ga="{ga}"{dc}'
 
 
@@ -222,6 +227,47 @@ def sec_models(p):
       </table>
     </div>
     <p class="gnote">가격과 입고 예정 시기는 제조사 일정에 따라 바뀔 수 있으며, 확정되는 대로 이 표에 반영합니다.</p>
+  </section>"""
+
+
+def sec_spotlight(p):
+    """Optional section on the main pre-order model: photos, what changed, specs."""
+    sp = p.get("spotlight")
+    if not sp:
+        return ""
+    imgs = "".join(f'<figure class="plate">{img(i)}</figure>' for i in sp.get("images", []))
+    changes = "\n        ".join(
+        f'<div class="pkg"><p class="eyebrow">{c["eyebrow"]}</p><h3>{c["t"]}</h3><p>{c["p"]}</p></div>' for c in sp["changes"])
+    rows = "".join(f"<div><dt>{r[0]}</dt><dd>{r[1]}</dd></div>" for r in sp["specs"])
+    src = sp.get("source")
+    src = f'<a class="link" href="{a(src["href"])}" target="_blank" rel="noopener">{src["label"]}</a>' if src else ""
+    return f"""<section id="{a(sp["id"])}" class="tint">
+    <div class="wrap sec">
+      <div class="statement" style="align-items:start">
+        <div class="hd" style="margin:0">
+          <p class="eyebrow">{sp["eyebrow"]}</p>
+          <h2 class="title">{sp["title"]}<span class="sub">{sp["sub"]}</span></h2>
+        </div>
+        <div>
+          <p class="desc">{sp["lede"]}</p>
+        </div>
+      </div>
+      <div class="spot-imgs">{imgs}</div>
+      <div class="pkgs four" style="margin-top:64px">
+        {changes}
+      </div>
+      <div class="specs-grid one" style="margin-top:64px">
+        <div>
+          <h3 class="spec-h">주요 사양</h3>
+          <dl class="spec">{rows}</dl>
+          <p class="gnote">{sp.get("note", "")}</p>
+          {src}
+        </div>
+      </div>
+      <div class="acts" style="margin-top:36px">
+        {btn("프리오더 상담 신청", CONSULT, solid=True, consult=True)}
+      </div>
+    </div>
   </section>"""
 
 
@@ -376,8 +422,12 @@ def ld(p):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
 
-def tabs():
-    return "\n      ".join(f'<a href="#{sid}"{" class=\"on\"" if sid == "overview" else ""}>{label}</a>' for sid, label in TABS)
+def tabs(p):
+    items = list(TABS)
+    if p.get("spotlight"):
+        sp = p["spotlight"]
+        items.insert(2, (sp["id"], sp.get("tab", sp["title"])))
+    return "\n      ".join(f'<a href="#{sid}"{" class=\"on\"" if sid == "overview" else ""}>{label}</a>' for sid, label in items)
 
 
 def nav_link(p):
@@ -389,7 +439,7 @@ def render(p):
     p = resolve(json.loads(json.dumps(p)))
     seo, og = p["seo"], p["hero"]["img"]
     robots = "index,follow,max-image-preview:large" if p.get("active") else "noindex,follow"
-    body = "\n\n  ".join([sec_hero(p), sec_band(p), sec_models(p), sec_credit(p), sec_how(p), sec_brands(p),
+    body = "\n\n  ".join([sec_hero(p), sec_band(p), sec_models(p), sec_spotlight(p), sec_credit(p), sec_how(p), sec_brands(p),
                           sec_examples(p), sec_terms(p), sec_faq(p), sec_contact(p)])
     return f"""<!doctype html>
 <html lang="ko">
@@ -455,7 +505,7 @@ def render(p):
   <div class="wrap">
     <span class="name">Pre-order</span>
     <div class="tabs">
-      {tabs()}
+      {tabs(p)}
     </div>
     {btn("프리오더 상담 신청", CONSULT, consult=True)}
   </div>

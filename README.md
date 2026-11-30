@@ -73,6 +73,7 @@ BMW 모토라드 월별 프로모션 페이지 구성(하이라이트 모델, �
 - `data/preorder.json`의 period, periodShort, payment, highlight, focus, models만 바꾸고 `python3 tools/build.py`를 실행합니다.
 - 모델별 크레딧은 models의 `credit`(정액), 입고 예정은 `eta`입니다. 하이라이트·함께 받는 모델 카드는 같은 slug의 값을 가져옵니다.
 - 모델 페이지가 있는 모델은 `page: true`로 두면 링크가 걸리고, 없으면 상담 신청으로 연결됩니다. `img`가 없으면 사진 자리에 모델명과 입고 예정 시기가 나옵니다.
+- `spotlight`를 넣으면 프리오더 모델 섹션 다음에 메인 모델 소개 섹션(사진 3장, 달라진 점, 주요 사양, 출처 링크)과 탭이 생깁니다. 하이라이트 카드에 `href`를 적으면 모델 페이지 대신 그 주소로 연결됩니다. 현재는 뉴트리노 2세대(벨로오렌지 MADE 2026 발표 글 기준, 사진은 벨로오렌지 Shopify CDN 주소)입니다.
 - `active`가 true일 때만 메인·프로모션 머리 메뉴에 프리오더 링크가 붙고 sitemap에 들어갑니다. false면 페이지는 noindex로 남습니다.
 
 ## 라인업 수정
