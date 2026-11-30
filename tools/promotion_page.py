@@ -12,7 +12,7 @@ This promotion is for customers who buy and build at Rubi Workshop. Rubi Supply 
 """
 import json
 
-from model_page import CONSULT, GA_ID, SITE, STORE, a, btn, img, plate
+from model_page import CONSULT, GA_ID, SITE, STORE, a, absu, btn, img, plate
 
 URL = SITE + "/promotion/"
 
@@ -45,6 +45,9 @@ def resolve(p):
     """Copy each model's credit onto the highlight and focus cards (same slug)."""
     by_slug = {m["slug"]: m for m in p["models"]}
     for m in [p["highlight"]] + p["focus"]:
+        if m.get("credit"):  # a lookbook build or any card with its own fixed credit
+            m["byRate"] = False
+            continue
         src = by_slug[m["slug"]]
         m["credit"] = credit(src, p)
         m["byRate"] = not src.get("credit")
@@ -57,7 +60,7 @@ def by_rate(p):
 
 
 def max_credit(p):
-    return max(credit(m, p) for m in p["models"])
+    return max([credit(m, p) for m in p["models"]] + [l["credit"] for l in p.get("lookbook") or []])
 
 
 def fixed_models(p):
@@ -193,21 +196,21 @@ def sec_models(p):
     rows = "\n          ".join(rows)
     return f"""<section id="models" class="wrap sec">
     <div class="hd">
-      <p class="eyebrow">{p["monthLabel"]} Highlight Model</p>
-      <h2 class="title">{hl["brand"]} {hl["name"]}<span class="sub">{p["monthLabel"]}의 하이라이트 모델, {hl["ko"]}</span></h2>
+      <p class="eyebrow">{p["monthLabel"]} {hl.get("eyebrow", "Highlight Model")}</p>
+      <h2 class="title">{hl["brand"]} {hl["name"]}<span class="sub">{p["monthLabel"]}의 {hl.get("kind", "하이라이트 모델")}, {hl["ko"]}</span></h2>
     </div>
-    <a class="card promo-hl" href="/{a(hl["slug"])}/" data-ga="promotion-highlight">
+    <a class="card promo-hl" href="{a(hl.get("href") or "/" + hl["slug"] + "/")}" data-ga="promotion-highlight">
       {plate(hl["img"])}
       <div>
         <p class="desc">{hl["desc"]}</p>
         {hl_num(p, hl)}
-        <span class="go">모델 페이지 보기</span>
+        <span class="go">{hl.get("go", "모델 페이지 보기")}</span>
       </div>
     </a>
 
     <div class="hd" style="margin-top:96px">
-      <p class="eyebrow">Focus Models</p>
-      <h2 class="title">Focus Models<span class="sub">함께 추천하는 모델</span></h2>
+      <p class="eyebrow">{"Focus Models" if len(p["focus"]) > 1 else "Focus Model"}</p>
+      <h2 class="title">{"Focus Models" if len(p["focus"]) > 1 else "Focus Model"}<span class="sub">함께 추천하는 모델</span></h2>
     </div>
     <div class="cards two">
       {focus}
@@ -404,7 +407,7 @@ def ld(p):
         {"@type": "WebPage", "@id": URL + "#webpage", "url": URL, "name": p["seo"]["title"],
          "description": p["seo"]["description"], "inLanguage": "ko-KR",
          "breadcrumb": {"@id": URL + "#breadcrumb"}, "publisher": {"@id": "https://rubiworkshop.com/#store"},
-         "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + p["hero"]["img"]["src"]}},
+         "primaryImageOfPage": {"@type": "ImageObject", "url": absu(p["hero"]["img"]["src"])}},
         {"@type": "BreadcrumbList", "@id": URL + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Bikes", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Promotion", "item": URL}]},
@@ -466,14 +469,14 @@ def render(p, extra_nav=""):
 <meta property="og:url" content="{URL}">
 <meta property="og:title" content="{a(seo["ogTitle"])}">
 <meta property="og:description" content="{a(seo["og"])}">
-<meta property="og:image" content="{SITE}{a(og["src"])}">
+<meta property="og:image" content="{a(absu(og["src"]))}">
 <meta property="og:image:width" content="{og["w"]}">
 <meta property="og:image:height" content="{og["h"]}">
 <meta property="og:image:alt" content="{a(og["alt"])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{a(seo["ogTitle"])}">
 <meta name="twitter:description" content="{a(seo["og"])}">
-<meta name="twitter:image" content="{SITE}{a(og["src"])}">
+<meta name="twitter:image" content="{a(absu(og["src"]))}">
 <script type="application/ld+json">
 {ld(p)}
 </script>
