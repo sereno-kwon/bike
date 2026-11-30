@@ -60,7 +60,7 @@ BMW 모토라드 월별 프로모션 페이지 구성(하이라이트 모델, �
 - 매달 `data/promotion.json`의 month, monthLabel, period, periodShort, seo, highlight, focus, models만 바꾸고 `python3 tools/build.py`를 실행합니다.
 - 빌드 크레딧은 모델의 `frame`(프레임 가격) x `rate`(%)로 계산합니다. 모델에 `credit`을 직접 적으면 그 금액(정액)을 씁니다. 하이라이트·포커스 카드의 금액은 models에서 같은 slug의 금액을 가져옵니다.
 - 빌드하면 `promotion/index.html`, 메인 페이지 머리의 안내 띠(`<!-- build:promo -->`), sitemap.xml, 404 주소 목록이 함께 바뀝니다.
-- `lookbook`에 룩북 글(title, model, ko, slug, href)을 넣으면 모델별 빌드 크레딧 표 아래에 같은 표 디자인의 룩북 목록이 생깁니다.
+- `lookbook`에 룩북 빌드(title, model, ko, slug, credit, href)를 넣으면 모델별 빌드 크레딧 표 맨 위에 룩북 줄로 들어갑니다. 시작 가격 칸은 룩북 글 링크, `credit`은 그 빌드의 크레딧(정액)입니다.
 - 프로모션이 없는 달은 `active`를 false로 둡니다. 메인 안내 띠가 빠지고 sitemap에서 제외되며 페이지는 noindex가 됩니다.
 - 빌드 크레딧 설명, 사용 방법, 유의사항, FAQ 문구는 매달 같으므로 `tools/promotion_page.py`에 있습니다.
 

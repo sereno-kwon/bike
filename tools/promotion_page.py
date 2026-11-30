@@ -184,7 +184,7 @@ def hl_num(p, hl):
 def sec_models(p):
     hl = p["highlight"]
     focus = "\n      ".join(model_card(m) for m in p["focus"])
-    rows = []
+    rows = [lookbook_row(l) for l in p.get("lookbook") or []]
     for m in p["models"]:
         tier = f' <b>{a(m["tier"])}</b>' if m.get("tier") else ""
         rows.append(
@@ -225,34 +225,17 @@ def sec_models(p):
         </tbody>
       </table>
     </div>
-    <p class="gnote">{table_note(p)}</p>{sec_lookbook(p)}
+    <p class="gnote">{table_note(p)}</p>
   </section>"""
 
 
-def sec_lookbook(p):
-    """Lookbook list under the credit table, same table design. Each row links to a rubiworkshop.com/lookbook post."""
-    items = p.get("lookbook") or []
-    if not items:
-        return ""
-    rows = "\n          ".join(
-        f'<tr><th scope="row"><a href="{a(l["href"])}" data-ga="promo-lookbook-{a(l["slug"])}">{l["title"]}</a><span class="ko">{l["ko"]}</span></th>'
-        f'<td><a href="/{a(l["slug"])}/">{l["model"]}</a></td>'
-        f'<td class="c"><a href="{a(l["href"])}" data-ga="promo-lookbook-{a(l["slug"])}">룩북 보기</a></td></tr>'
-        for l in items)
-    return f"""
-
-    <div class="hd" style="margin-top:96px">
-      <p class="eyebrow">Lookbook</p>
-      <h2 class="title">룩북<span class="sub">대상 모델로 완성한 루비워크샵 빌드</span></h2>
-    </div>
-    <div class="geo promo-table">
-      <table>
-        <thead><tr><th scope="col">룩북</th><th scope="col">모델</th><th scope="col">보기</th></tr></thead>
-        <tbody>
-          {rows}
-        </tbody>
-      </table>
-    </div>"""
+def lookbook_row(l):
+    """A lookbook build, listed above the models in the credit table. Links to its rubiworkshop.com/lookbook post."""
+    href = a(l["href"])
+    ga = f'promo-lookbook-{a(l["slug"])}'
+    return (f'<tr><th scope="row"><a href="{href}" data-ga="{ga}">{l["title"]}</a> <b>Lookbook</b>'
+            f'<span class="ko">{l["ko"]}</span></th>'
+            f'<td><a href="{href}" data-ga="{ga}">룩북 보기</a></td><td class="c">{won(l["credit"])}</td></tr>')
 
 
 def table_note(p):
