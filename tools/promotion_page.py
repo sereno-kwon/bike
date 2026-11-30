@@ -235,7 +235,7 @@ def lookbook_row(l):
     ga = f'promo-lookbook-{a(l["slug"])}'
     return (f'<tr><th scope="row"><a href="{href}" data-ga="{ga}">{l["title"]}</a> <b>Lookbook</b>'
             f'<span class="ko">{l["ko"]}</span></th>'
-            f'<td><a href="{href}" data-ga="{ga}">룩북 보기</a></td><td class="c">{won(l["credit"])}</td></tr>')
+            f'<td>{l["price"] if l.get("price") else f'<a href="{href}" data-ga="{ga}">룩북 보기</a>'}</td><td class="c">{won(l["credit"])}</td></tr>')
 
 
 def table_note(p):
