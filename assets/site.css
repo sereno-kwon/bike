@@ -133,6 +133,8 @@ section,main [id]{scroll-margin-top:calc(var(--bar-h) + env(safe-area-inset-top,
 @media (min-width:900px){.sec{padding-block:112px}}
 .tint{background:var(--surface)}
 .tint .plate{background:var(--bg)}
+.tint + .feat{padding-top:72px}
+@media (min-width:900px){.tint + .feat{padding-top:112px}}
 
 /* Statement */
 .statement{display:grid;gap:40px}
