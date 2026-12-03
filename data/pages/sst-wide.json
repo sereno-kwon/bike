@@ -15,7 +15,7 @@
   "offers": {"low": 5500000, "high": 5500000},
   "seo": {
     "title": "몰튼 SST 와이드 | Moulton SST WIDE | 루비워크샵",
-    "description": "몰튼 SST 와이드(Moulton SST WIDE). 406 휠에 최대 50mm 타이어, 리딩링크와 모노스피어 서스펜션의 헤어핀 스페이스프레임. 세 가지 레퍼런스 빌드, 사양과 지오메트리, 반포 몰튼 쇼룸 상담 안내.",
+    "description": "몰튼 SST 와이드(Moulton SST WIDE). 406 휠에 최대 50mm 타이어, 리딩링크와 모노스피어 서스펜션의 헤어핀 스페이스프레임. 세 가지 룩북 빌드, 사양과 지오메트리, 반포 몰튼 쇼룸 상담 안내.",
     "ogTitle": "몰튼 SST 와이드 | Moulton SST WIDE",
     "og": "작은 바퀴, 넓은 타이어. 몰튼의 승차감을 더 먼 길까지. 반포 몰튼 쇼룸에서 직접 보실 수 있습니다.",
     "product": "TSR의 설계를 다듬어 뒤틀림 강성은 보강하고 무게는 덜어낸 SST의 와이드 프레임. 406 휠에 최대 50mm 타이어를 지원합니다."
@@ -33,7 +33,7 @@
       {"k": "최대 하중", "v": "120 kg"}
     ]
   },
-  "band": "실버그레이와 리비에라 블루, 세 가지 레퍼런스 빌드를 반포 몰튼 쇼룸에서 직접 보실 수 있습니다.",
+  "band": "실버그레이, 브라이트 레드, 리비에라 블루. 세 가지 룩북 빌드를 반포 몰튼 쇼룸에서 상담해 보세요.",
   "statement": {
     "eyebrow": "Handbuilt in UK",
     "title": "작은 바퀴, 넓은 타이어.",
@@ -47,7 +47,7 @@
     "rows": [
       {"t": "Wide Clearance", "s": "406 휠에 50mm 타이어", "desc": "와이드 프레임이 만드는 여유로 도시와 투어를 함께 달립니다. 타이어 폭에 따라 도심의 경쾌함부터 비포장의 안정감까지 성격이 달라집니다.<sup>1</sup>", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/d904c4ce7fc1d.jpg", "alt": "Velocity Cliffhanger 림과 슈발베 빌리 봉커 타이어"}},
       {"t": "Since 1962", "s": "작은 바퀴로 얼마나 멀리 갈 수 있는가", "desc": "1962년부터 이어온 몰튼의 질문에 대한 SST의 답. 작은 휠의 경쾌함은 그대로 두고, 노면에서 올라오는 진동은 서스펜션이 걸러냅니다.", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/9c36b3e39626f.jpg", "alt": "뒤쪽 사선에서 본 몰튼 SST 와이드 헤어핀 스페이스프레임"}},
-      {"t": "Rubi Workshop Builds", "s": "한국의 길에 맞춘 레퍼런스 빌드", "desc": "루비워크샵이 한국의 길과 라이더에 맞춰 구성한 세 가지 기준 빌드가 있습니다. 모든 부품은 상담을 통해 바꿀 수 있습니다.", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/9fbd46b0f8175.jpg", "alt": "Velo Orange 그래놀라 바와 Paul Component 박스카 스템"}}
+      {"t": "Rubi Workshop Builds", "s": "한국의 길에 맞춘 룩북 빌드", "desc": "루비워크샵이 한국의 길과 라이더에 맞춰 완성한 세 가지 룩북 빌드가 있습니다. 모든 부품은 상담을 통해 바꿀 수 있습니다.", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/9fbd46b0f8175.jpg", "alt": "Velo Orange 그래놀라 바와 Paul Component 박스카 스템"}}
     ]
   },
   "figures": {
@@ -73,14 +73,14 @@
   },
   "configure": {
     "eyebrow": "Rubi Workshop",
-    "title": "Reference Builds",
-    "sub": "세 가지 레퍼런스 빌드",
-    "desc": "루비워크샵이 한국의 길과 라이더에 맞춰 구성한 기준 빌드입니다. 모든 부품은 상담을 통해 바꿀 수 있습니다. 다른 몰튼 컬러는 공장 특별 발주로 선택할 수 있습니다.",
+    "title": "Lookbook",
+    "sub": "세 가지 룩북 빌드",
+    "desc": "루비워크샵이 한국의 길과 라이더에 맞춰 완성한 SST 와이드 룩북 빌드입니다. 모든 부품은 상담을 통해 바꿀 수 있습니다. 다른 몰튼 컬러는 공장 특별 발주로 선택할 수 있습니다.",
     "cta": "이 빌드로 상담하기",
     "pkgs": [
       {"eyebrow": "Silver Grey · 시티, 투어링", "t": "실버그레이 업라이트", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/55099274198ec.jpg", "alt": "몰튼 SST 와이드 실버그레이 업라이트"}, "list": ["구동계: LTWOO A7 1×10 · 50T / 11-40T", "브레이크: 앞 V브레이크 · 뒤 Shimano TX805 기계식 디스크", "크랭크: SENICX FD2 · 170 mm", "콕핏: 그래놀라 바 · 박스카 스템", "타이어: Schwalbe Billy Bonkers 50 mm", "시트포스트: 몰튼 M 제로백 · 31.6 mm"]},
-      {"eyebrow": "Silver Grey · 그래블, 장거리 투어링", "t": "실버그레이 드롭", "list": ["구동계: Shimano Dura-Ace R9100 2×11 · 53-39T / 11-28T", "브레이크: 폴 미니모토 (앞) · 폴 클램퍼 (뒤)", "크랭크: 엑스트라라이트 체인링 · 170 mm", "타이어: Maxxis Torch 48 mm", "러기지: 몰튼 리어 러기지 캐리어 · 투어링 리어백"]},
-      {"eyebrow": "Riviera Blue · 로드, 투어링", "t": "리비에라 블루 드롭", "list": ["구동계: Shimano 105 R7000 2×11 · 50-34T / 11-34T", "브레이크: 폴 모토라이트 (앞) · 폴 클램퍼 (뒤)", "휠: 화이트인더스트리 T11 · CLD 허브, 벨로시티 다이애드 실버 림", "타이어: Schwalbe Kojak 35 mm", "바테이프: 시클로베이션 퓨전 오렌지"]}
+      {"eyebrow": "Bright Red · 어반 올로드", "t": "아라리오 동문모텔 II", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/b76aeab4abe50.jpg", "alt": "몰튼 SST 와이드 코리아 에디션 브라이트 레드, 제주 아라리오뮤지엄 동문모텔 II 앞"}, "list": ["프레임: SST 와이드 코리아 에디션 · 브라이트 레드", "구동계: Shimano GRX 1×11 · 42T / 11-42T", "브레이크: 폴 미니모토 (앞) · 폴 클램퍼 (뒤)", "크랭크: 폴 100% 퓨어 폴 · 170 mm", "콕핏: 벨로오렌지 커비 바 · 박스카 스템", "휠: 화이트인더스트리 T11 · CLD 허브, 벨로시티 클리프행어 림", "타이어: Schwalbe SX-R 20×1.85", "안장: 베르투 아스핀 오픈"], "link": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175952660&t=board"},
+      {"eyebrow": "Riviera Blue · 로드, 투어링", "t": "리비에라 블루", "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/82b36cc01695f.jpg", "alt": "몰튼 SST 와이드 리비에라 블루 룩북 빌드"}, "list": ["구동계: Shimano 105 R7000 2×11 · 50-34T / 11-34T", "브레이크: 폴 모토라이트 (앞) · 폴 클램퍼 (뒤)", "휠: 화이트인더스트리 T11 · CLD 허브, 벨로시티 다이애드 실버 림", "BB: 화이트인더스트리 BSA 30 mm · 블루", "타이어: Schwalbe Kojak 35 mm", "페달: MKS 실반 투어링 넥스트", "포인트: 오렌지 튠업 파츠 · 닛센 케이블"], "link": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175340027&t=board"}
     ]
   },
   "geometry": {

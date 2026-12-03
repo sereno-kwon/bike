@@ -232,7 +232,9 @@ def sec_configure(p):
         lst = "<ul>" + "".join(f"<li>{l}</li>" for l in x["list"]) + "</ul>" if x.get("list") else ""
         para = f'<p>{x["p"]}</p>' if x.get("p") else ""
         price = f'<p class="pp">{x["price"]}</p>' if x.get("price") else ""
-        pk.append(f'<div class="pkg{" has-img" if im else ""}">{im}<p class="eyebrow">{x.get("eyebrow", "")}</p><h3>{x["t"]}</h3>{para}{lst}{price}</div>')
+        link = (f'<p class="pp"><a class="link" href="{html.escape(x["link"])}" target="_blank" rel="noopener">'
+                f'{x.get("link_label", "룩북 보기")}</a></p>') if x.get("link") else ""
+        pk.append(f'<div class="pkg{" has-img" if im else ""}">{im}<p class="eyebrow">{x.get("eyebrow", "")}</p><h3>{x["t"]}</h3>{para}{lst}{price}{link}</div>')
     n = len(c["pkgs"])
     grid = " four" if n % 4 == 0 else (" three" if n % 3 == 0 else "")
     return f"""<section id="configure" class="tint">
