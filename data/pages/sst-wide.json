@@ -12,7 +12,7 @@
   "category": "Small Wheel · ATB",
   "ldCategory": "미니벨로",
   "manufacturerUrl": "https://www.moultonbicycles.co.uk/",
-  "offers": {"low": 5500000, "high": 5500000},
+  "offers": {"low": 6100000, "high": 6100000},
   "seo": {
     "title": "몰튼 SST 와이드 | Moulton SST WIDE | 루비워크샵",
     "description": "몰튼 SST 와이드(Moulton SST WIDE). 406 휠에 최대 50mm 타이어, 리딩링크와 모노스피어 서스펜션의 헤어핀 스페이스프레임. 세 가지 룩북 빌드, 사양과 지오메트리, 반포 몰튼 쇼룸 상담 안내.",
@@ -23,11 +23,11 @@
   "card": {"img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/866dd8be3205c.jpg", "alt": "몰튼 SST 와이드 실버그레이 측면"}},
   "hero": {
     "img": {"src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/55099274198ec.jpg", "alt": "몰튼 SST 와이드 실버그레이 업라이트 빌드 측면"},
-    "price": "프레임 5,500,000원",
+    "price": "프레임 6,100,000원부터",
     "priceNote": "프레임 기준 소비자가. 완성차 가격은 빌드 구성에 따라 달라집니다<sup>3</sup>",
     "desc": "TSR의 설계에 메스를 대 뒤틀림 강성은 보강하고, 튜빙 사이즈를 바꿔 무게는 덜어냈습니다. 크로몰리 몰튼의 계보를 잇는 SST의 와이드 프레임입니다.",
     "stats": [
-      {"k": "프레임 판매가", "cur": "KRW", "v": "5,500,000<sup>3</sup>"},
+      {"k": "프레임 판매가", "cur": "KRW", "v": "6,100,000<sup>3</sup>"},
       {"k": "휠 사이즈", "v": "20″ (406)"},
       {"k": "타이어 클리어런스", "v": "최대 50 mm<sup>1</sup>"},
       {"k": "최대 하중", "v": "120 kg"}
@@ -121,13 +121,13 @@
       ["최대 하중", "120 kg"]
     ],
     "priceSup": "<sup>3</sup>",
-    "prices": [{"eyebrow": "Frame", "v": "5,500,000", "unit": "원", "note": "프레임 기준 소비자가"}]
+    "prices": [{"eyebrow": "Frame", "v": "6,100,000", "unit": "원부터", "note": "프레임 기준 소비자가"}]
   },
   "more": {"eyebrow": "More from Moulton", "title": "같은 원리, 다른 성격.", "sub": "몰튼의 다른 모델."},
   "close": {
     "sub": "반포 몰튼 쇼룸에서 직접 보세요.",
     "stats": [
-      {"k": "프레임 판매가", "cur": "KRW", "v": "5,500,000<sup>3</sup>"},
+      {"k": "프레임 판매가", "cur": "KRW", "v": "6,100,000<sup>3</sup>"},
       {"k": "휠 사이즈", "v": "20″ (406)"},
       {"k": "타이어 클리어런스", "v": "최대 50 mm<sup>1</sup>"},
       {"k": "최대 하중", "v": "120 kg"}
