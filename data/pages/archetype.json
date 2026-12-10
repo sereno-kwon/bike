@@ -76,12 +76,13 @@
     "eyebrow": "Reference",
     "title": "Beautiful Wonder.",
     "sub": "루비워크샵 룩북 빌드",
+    "img": {"src": "https://cdn-optimized.imweb.me/upload/S20200311e09de2572a4ce/b52c9cd282b33.jpg?w=2000", "alt": "루비워크샵에서 완성한 바스티온 아키타입 스램 레드 AXS E1 빌드", "w": 2000, "h": 1333},
     "desc": "루비워크샵에서 완성한 아키타입 로드 빌드입니다. 스램 레드 AXS E1 무선 그룹셋에 파팅턴 R39/44 MK2 휠셋을 더하고, 루비 시그니처 가죽 바테이프로 마무리했습니다.",
     "pkgs": [
-      {"eyebrow": "Drivetrain", "t": "SRAM Red AXS E1", "list": ["레드 AXS E1 앞·뒤 변속기", "167.5mm DUB 크랭크, 48/35T 체인링", "레드 XG-1290 12단 10-36T 카세트", "울프투스 T47 BB, 골드"]},
-      {"eyebrow": "Brakes", "t": "Red AXS E1 HRD", "list": ["레드 AXS E1 HRD 레버·캘리퍼", "카본티 X-Rotor 스틸카본 3 로터, 앞 160mm · 뒤 140mm", "폴 컴포넌트 프론트 플랫마운트 어댑터, 폴리시드"]},
-      {"eyebrow": "Wheels", "t": "Partington R39/44 MK2", "list": ["파팅턴 R 시리즈 R39/44 MK2, XDR", "미쉐린 파워컵 28mm", "슈발베 SV17 튜브, 60mm 밸브"]},
-      {"eyebrow": "Finish", "t": "Rubi Signature", "list": ["루비 시그니처 가죽 바테이프", "엑스트라라이트 하이퍼플러그 바 플러그", "비요른 디반 새들, 143mm", "시마노 듀라에이스 PD-R9100 페달", "울프투스 모스 티타늄 물통 케이지"]}
+      {"eyebrow": "Drivetrain", "img": {"src": "https://cdn-optimized.imweb.me/upload/S20200311e09de2572a4ce/32029459e6691.jpg?w=800", "alt": "아키타입 빌드의 스램 레드 AXS E1 크랭크와 체인링", "w": 750, "h": 500}, "t": "SRAM Red AXS E1", "list": ["레드 AXS E1 앞·뒤 변속기", "167.5mm DUB 크랭크, 48/35T 체인링", "레드 XG-1290 12단 10-36T 카세트", "울프투스 T47 BB, 골드"]},
+      {"eyebrow": "Brakes", "img": {"src": "https://cdn-optimized.imweb.me/upload/S20200311e09de2572a4ce/c6937925063c4.jpg?w=800", "alt": "카본티 X-Rotor 앞 브레이크 로터", "w": 750, "h": 500}, "t": "Red AXS E1 HRD", "list": ["레드 AXS E1 HRD 레버·캘리퍼", "카본티 X-Rotor 스틸카본 3 로터, 앞 160mm · 뒤 140mm", "폴 컴포넌트 프론트 플랫마운트 어댑터, 폴리시드"]},
+      {"eyebrow": "Wheels", "img": {"src": "https://cdn-optimized.imweb.me/upload/S20200311e09de2572a4ce/e8a4c533ca8ad.jpg?w=800", "alt": "파팅턴 R39/44 MK2 앞 휠", "w": 750, "h": 500}, "t": "Partington R39/44 MK2", "list": ["파팅턴 R 시리즈 R39/44 MK2, XDR", "미쉐린 파워컵 28mm", "슈발베 SV17 튜브, 60mm 밸브"]},
+      {"eyebrow": "Finish", "img": {"src": "https://cdn-optimized.imweb.me/upload/S20200311e09de2572a4ce/69b0611a87028.jpg?w=800", "alt": "루비 시그니처 가죽 바테이프를 감은 바스티온 바스템", "w": 750, "h": 1125, "pos": "50% 30%"}, "t": "Rubi Signature", "list": ["루비 시그니처 가죽 바테이프", "엑스트라라이트 하이퍼플러그 바 플러그", "비요른 디반 새들, 143mm", "시마노 듀라에이스 PD-R9100 페달", "울프투스 모스 티타늄 물통 케이지"]}
     ],
     "cta": "이 빌드로 상담하기",
     "links": [{"label": "아키타입 룩북 보기", "href": "https://rubiworkshop.com/lookbook/?bmode=view&idx=176121345&t=board"}]
