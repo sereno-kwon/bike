@@ -238,7 +238,7 @@ def sec_configure(p):
         pk.append(f'<div class="pkg{" has-img" if im else ""}">{im}<p class="eyebrow">{x.get("eyebrow", "")}</p><h3>{x["t"]}</h3>{para}{lst}{price}{link}</div>')
     n = len(c["pkgs"])
     grid = " four" if n % 4 == 0 else (" three" if n % 3 == 0 else "")
-    lead = plate(c["img"], style="margin-bottom:32px") + "\n      " if c.get("img") else ""
+    lead = plate(c["img"], style="aspect-ratio:16/9;margin-bottom:32px") + "\n      " if c.get("img") else ""
     extra = "".join(btn(l["label"], l["href"], ext=l["href"].startswith("http")) for l in c.get("links", []))
     return f"""<section id="{c.get("id", "configure")}" class="tint">
     <div class="wrap sec">
