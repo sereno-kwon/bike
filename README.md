@@ -71,7 +71,7 @@ BMW 모토라드 월별 프로모션 페이지 구성(하이라이트 모델, �
 
 ## 상담 링크
 
-상담 신청서는 아직 아임웹(rubiworkshop.com/models의 `#rwc-form`)에 있어 모든 상담 버튼이 `https://rubiworkshop.com/models#rwc-form`으로 연결됩니다. 신청서를 이 사이트로 옮기면 `data-consult`가 붙은 링크 주소만 일괄 바꾸면 됩니다.
+모든 상담 버튼(`data-consult`)은 루비워크샵 카카오톡 채널 채팅 `https://pf.kakao.com/_NFnBj/chat`으로 새 창에서 연결됩니다. 주소는 `tools/model_page.py`의 `CONSULT` 한 곳에서 바꾸면 생성기로 만드는 모든 페이지에 반영됩니다.
 
 ## 검색 최적화
 

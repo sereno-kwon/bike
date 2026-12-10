@@ -15,7 +15,7 @@ import json
 
 SITE = "https://bike.rubiworkshop.com"
 GA_ID = "G-JL1KFMCJLL"
-CONSULT = "https://rubiworkshop.com/models#rwc-form"
+CONSULT = "https://pf.kakao.com/_NFnBj/chat"
 SHOWROOM = "https://rubiworkshop.com/showroom"
 
 
@@ -65,7 +65,7 @@ def stats(items):
 def btn(label, href, solid=False, consult=False, ext=False):
     cls = "btn solid" if solid else "btn"
     dc = " data-consult" if consult else ""
-    tgt = ' target="_blank" rel="noopener"' if ext else ""
+    tgt = ' target="_blank" rel="noopener"' if (ext or consult) else ""
     return f'<a class="{cls}" href="{a(href)}"{dc}{tgt}>{label}</a>'
 
 

@@ -131,7 +131,7 @@
     var t = e.target, a = t.closest && t.closest('a');
     if (a) {
       var href = a.getAttribute('href') || '';
-      if (a.hasAttribute('data-consult') || /rubiworkshop\.com\/models/.test(href)) return track('consulting_click', { link_location: where(a), model: document.body.getAttribute('data-model') || '' });
+      if (a.hasAttribute('data-consult') || /rubiworkshop\.com\/models|pf\.kakao\.com\/_NFnBj/.test(href)) return track('consulting_click', { link_location: where(a), model: document.body.getAttribute('data-model') || '' });
       if (a.closest('.models')) return track('model_click', { model: a.getAttribute('data-model') || href });
       if (/rubisupply\.com/.test(href)) return track('dealer_click', { link_location: where(a) });
       var m = href.match(/instagram|kakao|youtube/);
