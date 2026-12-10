@@ -240,6 +240,8 @@ section,main [id]{scroll-margin-top:calc(var(--bar-h) + env(safe-area-inset-top,
 .acc summary::after{content:"+";font-size:24px;line-height:1;color:var(--muted);transition:transform .2s}
 .acc details[open] summary::after{transform:rotate(45deg)}
 .acc .body{padding:0 0 24px;color:var(--muted);max-width:66ch}
+.acc .body ul{margin:10px 0 0;padding-left:16px;list-style:"· "}
+.acc .body li{margin-top:4px}
 
 /* Specs */
 .specs-grid{display:grid;gap:48px}
