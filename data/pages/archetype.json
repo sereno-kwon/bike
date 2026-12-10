@@ -71,15 +71,20 @@
     ]
   },
   "configure": {
-    "title": "Every bike is unique as you are.",
-    "sub": "그룹셋과 업그레이드를 고릅니다.",
-    "desc": "세 가지 그룹셋 중 하나를 고르고, 바스티온 크랭크와 파워미터, 오버사이즈 풀리로 업그레이드할 수 있습니다. 휠셋, 새들과 바테이프도 상담을 통해 정합니다.",
+    "id": "reference",
+    "tab": "레퍼런스",
+    "eyebrow": "Reference",
+    "title": "Beautiful Wonder.",
+    "sub": "루비워크샵 룩북 빌드",
+    "desc": "루비워크샵에서 완성한 아키타입 로드 빌드입니다. 스램 레드 AXS E1 무선 그룹셋에 파팅턴 R39/44 MK2 휠셋을 더하고, 루비 시그니처 가죽 바테이프로 마무리했습니다.",
     "pkgs": [
-      {"eyebrow": "Groupset 01", "t": "Shimano Dura-Ace Di2", "p": "시마노 듀라에이스 Di2. 시마노의 최상위 전동 로드 그룹셋입니다."},
-      {"eyebrow": "Groupset 02", "t": "SRAM Red E1", "p": "스램 레드 E1. 스램의 최상위 무선 전동 로드 그룹셋입니다."},
-      {"eyebrow": "Groupset 03", "t": "Campagnolo Super Record WRL", "p": "캄파놀로 슈퍼레코드 WRL. 캄파놀로의 무선 전동 로드 그룹셋입니다."},
-      {"eyebrow": "Upgrade", "t": "Bastion Upgrades", "list": ["바스티온 크랭크 BC-01", "파워미터", "오버사이즈 풀리"]}
-    ]
+      {"eyebrow": "Drivetrain", "t": "SRAM Red AXS E1", "list": ["레드 AXS E1 앞·뒤 변속기", "167.5mm DUB 크랭크, 48/35T 체인링", "레드 XG-1290 12단 10-36T 카세트", "울프투스 T47 BB, 골드"]},
+      {"eyebrow": "Brakes", "t": "Red AXS E1 HRD", "list": ["레드 AXS E1 HRD 레버·캘리퍼", "카본티 X-Rotor 스틸카본 3 로터, 앞 160mm · 뒤 140mm", "폴 컴포넌트 프론트 플랫마운트 어댑터, 폴리시드"]},
+      {"eyebrow": "Wheels", "t": "Partington R39/44 MK2", "list": ["파팅턴 R 시리즈 R39/44 MK2, XDR", "미쉐린 파워컵 28mm", "슈발베 SV17 튜브, 60mm 밸브"]},
+      {"eyebrow": "Finish", "t": "Rubi Signature", "list": ["루비 시그니처 가죽 바테이프", "엑스트라라이트 하이퍼플러그 바 플러그", "비요른 디반 새들, 143mm", "시마노 듀라에이스 PD-R9100 페달", "울프투스 모스 티타늄 물통 케이지"]}
+    ],
+    "cta": "이 빌드로 상담하기",
+    "links": [{"label": "아키타입 룩북 보기", "href": "https://rubiworkshop.com/lookbook/?bmode=view&idx=176121345&t=board"}]
   },
   "process": {
     "tab": "제작",

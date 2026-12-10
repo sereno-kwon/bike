@@ -118,7 +118,8 @@ def sec_statement(p):
         if p.get("process"):
             links.append(btn(p["process"].get("tab", "제작 과정"), "#process"))
         elif p.get("configure"):
-            links.append(btn("구성 보기", "#configure"))
+            c = p["configure"]
+            links.append(btn(c.get("tab", "구성") + " 보기", "#" + c.get("id", "configure")))
         acts = '<div class="acts">' + "".join(links) + "</div>" if links else ""
     fig = plate(s["img"]) if s.get("img") else ""
     return f"""<div class="wrap sec">
@@ -237,14 +238,15 @@ def sec_configure(p):
         pk.append(f'<div class="pkg{" has-img" if im else ""}">{im}<p class="eyebrow">{x.get("eyebrow", "")}</p><h3>{x["t"]}</h3>{para}{lst}{price}{link}</div>')
     n = len(c["pkgs"])
     grid = " four" if n % 4 == 0 else (" three" if n % 3 == 0 else "")
-    return f"""<section id="configure" class="tint">
+    extra = "".join(btn(l["label"], l["href"], ext=l["href"].startswith("http")) for l in c.get("links", []))
+    return f"""<section id="{c.get("id", "configure")}" class="tint">
     <div class="wrap sec">
       {hd(dict(c, eyebrow=c.get("eyebrow", "Configure")))}
       <div class="pkgs{grid}">
         {"".join(pk)}
       </div>
       <div class="acts" style="margin-top:36px">
-        {btn(c.get("cta", "이 구성으로 상담하기"), CONSULT, consult=True)}
+        {btn(c.get("cta", "이 구성으로 상담하기"), CONSULT, consult=True)}{extra}
       </div>
     </div>
   </section>"""
@@ -411,6 +413,9 @@ def tabs(p):
             label = p["process"].get("tab", label)
         if sid == "technology":
             label = p["technology"].get("tab", label)
+        if sid == "configure":
+            label = p["configure"].get("tab", label)
+            sid = p["configure"].get("id", sid)
         out.append(f'<a href="#{sid}"{" class=\"on\"" if sid == "overview" else ""}>{label}</a>')
     return "\n      ".join(out)
 
