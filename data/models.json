@@ -49,6 +49,7 @@
       "image": "https://www.moultonbicycles.co.uk/cdn/shop/files/moulton-ns-rapide-stone-wall-light-gravel-path.jpg?width=1200",
       "imageAlt": "돌담 앞 자갈길에 선 몰튼 NS 라피드 선라이즈 오렌지",
       "models": [
+        {"slug": "the-hall-se", "name": "The Hall SE", "ko": "더 홀 스페셜 에디션", "cat": ["Special Edition", "City"], "summary": "몰튼이 태어난 저택 더 홀에 바치는 스페셜 에디션. 전용 홀 그린 컬러와 각인 스테인리스 배지.", "price": "5,380,000원부터", "url": "https://moultonbicycles.co.kr/the-hall-se/"},
         {"slug": "sst-wide", "name": "SST WIDE", "ko": "SST 와이드", "cat": ["Small Wheel", "ATB"], "summary": "넓은 타이어로 더 안정적이고 편안한 주행감을 더한 몰튼 SST 와이드.", "price": "프레임셋 6,100,000원부터", "url": "https://sst.rubiworkshop.com/"},
         {"slug": "tsr", "name": "TSR 9", "ko": "", "cat": ["Best Seller", "City"], "badge": "시승", "summary": "몰튼 엔지니어링을 가장 부담 없이 시작하는 모델. 출퇴근과 레저, 가벼운 투어링을 위한 분리형 미니벨로.", "price": "5,480,000원부터", "url": "https://moultonbicycles.co.kr/tsr/"},
         {"slug": "xtb", "name": "XTB", "ko": "", "cat": ["Y-frame", "All Terrain"], "summary": "최초의 양산형 풀 서스펜션 MTB였던 AM-ATB의 후계자. 자갈길과 숲길, 혼합 노면을 위한 분리형 프레임.", "price": "10,200,000원부터", "url": "https://moultonbicycles.co.kr/xtb/"},
@@ -60,8 +61,7 @@
         {"slug": "ns-marathon", "name": "NS Marathon", "ko": "NS 마라톤", "cat": ["New Series", "Long Distance"], "summary": "먼 거리를 꾸준히 달리는 안정감에 초점을 맞춘 뉴 시리즈. 스토브 에나멜과 스테인리스 두 가지 마감.", "price": "24,800,000원부터", "url": "https://moultonbicycles.co.kr/ns-marathon/"},
         {"slug": "am-gt", "name": "AM GT", "ko": "", "cat": ["AM Series", "Grand Touring"], "summary": "17인치 휠의 오리지널 AM을 올 스테인리스로 만든 그랜드 투어러. 하이드로라스틱 리어 서스펜션.", "price": "26,000,000원부터", "url": "https://moultonbicycles.co.kr/am-gt/"},
         {"slug": "jubilee", "name": "Jubilee", "ko": "주빌리", "cat": ["AM Series", "Road & Touring"], "summary": "몰튼 50주년을 기념해 태어난 모델. 1986년 AM 스페이스프레임을 20인치 휠에 맞게 다시 설계했습니다.", "price": "15,700,000원부터", "url": "https://moultonbicycles.co.kr/jubilee/"},
-        {"slug": "am-speed", "name": "AM Speed", "ko": "AM 스피드", "cat": ["AM Series", "Road"], "summary": "레이스 어크로스 아메리카를 위해 개발한 오리지널 AM의 일체형 레이싱 버전. 17인치 휠.", "price": "15,700,000원부터", "url": "https://moultonbicycles.co.kr/am-speed/"},
-        {"slug": "the-hall-se", "name": "The Hall SE", "ko": "더 홀 스페셜 에디션", "cat": ["Special Edition", "City"], "summary": "몰튼이 태어난 저택 더 홀에 바치는 스페셜 에디션. 전용 홀 그린 컬러와 각인 스테인리스 배지.", "price": "5,380,000원부터", "url": "https://moultonbicycles.co.kr/the-hall-se/"}
+        {"slug": "am-speed", "name": "AM Speed", "ko": "AM 스피드", "cat": ["AM Series", "Road"], "summary": "레이스 어크로스 아메리카를 위해 개발한 오리지널 AM의 일체형 레이싱 버전. 17인치 휠.", "price": "15,700,000원부터", "url": "https://moultonbicycles.co.kr/am-speed/"}
       ]
     },
     {
