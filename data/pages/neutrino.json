@@ -6,42 +6,48 @@
  "accent": "#c9622a",
  "name": "Velo Orange Neutrino",
  "nameShort": "Neutrino",
- "ko": "벨로오렌지 뉴트리노",
+ "ko": "벨로오렌지 뉴트리노 2세대",
  "koShort": "뉴트리노",
- "badge": "Steel",
+ "badge": "Gen 2",
  "category": "Mini Velo · ATB",
  "ldCategory": "미니벨로",
  "manufacturerUrl": "https://velo-orange.com/",
  "offers": {
-  "low": 1925000,
-  "high": 1925000
+  "low": 1790000,
+  "high": 1790000
  },
  "seo": {
-  "title": "벨로오렌지 뉴트리노 | Velo Orange Neutrino | 루비워크샵",
-  "description": "벨로오렌지 뉴트리노(Velo Orange Neutrino). 20인치 BMX 휠에 2.3인치 타이어와 펜더까지 들어가는 크로몰리 미니벨로. 루비워크샵 커스텀 빌드, 사양과 가격, 상담 안내.",
-  "ogTitle": "벨로오렌지 뉴트리노 | Velo Orange Neutrino",
-  "og": "작고 단단한 미니벨로로 즐기는 전천후 어드벤처. 루비워크샵에서 가장 많이 찾는 미니벨로 중 하나.",
-  "product": "20인치(406) BMX 휠을 쓰는 벨로오렌지의 4130 더블 버티드 크로몰리 미니벨로 프레임셋. 펜더를 달고도 2.3인치 타이어가 들어갑니다."
+  "title": "벨로오렌지 뉴트리노 2세대 | Velo Orange Neutrino Gen 2 | 루비워크샵",
+  "description": "벨로오렌지 뉴트리노 2세대(Velo Orange Neutrino Gen 2). 20인치(406) 휠, 12mm 스루액슬, 최대 2.5인치 타이어, 헤드튜브 캐리어 마운트를 갖춘 크로몰리 미니벨로. 프레임셋 1,790,000원, 루비워크샵 빌드 상담.",
+  "ogTitle": "벨로오렌지 뉴트리노 2세대 | Velo Orange Neutrino Gen 2",
+  "og": "스루액슬과 2.5인치 타이어, 캐리어 마운트로 돌아온 2세대 뉴트리노. 프레임셋 1,790,000원.",
+  "product": "20인치(406) 휠을 쓰는 벨로오렌지의 더블·트리플 버티드 크로몰리 미니벨로 프레임셋 2세대. 앞 12×100mm, 뒤 12×142mm 스루액슬과 슬라이딩 드롭아웃, 펜더 없이 최대 2.5인치 타이어가 들어갑니다."
  },
  "card": {
   "img": {
-   "src": "https://velo-orange.com/cdn/shop/files/P1190720_1200x.jpg",
-   "alt": "벨로오렌지 뉴트리노"
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05590_1800x.jpg",
+   "alt": "녹슨 컨테이너 앞에 선 뉴트리노 2세대 완성차, 프런트 바스켓과 탑튜브 백",
+   "w": 1800,
+   "h": 1800,
+   "pos": "50% 62%"
   }
  },
  "hero": {
   "img": {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/1ebc6c532d869.jpg",
-   "alt": "벨로오렌지 뉴트리노 그린 커스텀 빌드"
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05590_1800x.jpg",
+   "alt": "녹슨 컨테이너 앞에 선 뉴트리노 2세대 완성차, 프런트 바스켓과 탑튜브 백",
+   "w": 1800,
+   "h": 1800,
+   "pos": "50% 62%"
   },
-  "price": "프레임셋 1,925,000원부터",
+  "price": "프레임셋 1,790,000원",
   "priceNote": "완성차 가격은 빌드 구성에 따라 상담에서 안내<sup>1</sup>",
-  "desc": "작고 단단한 미니벨로의 민첩함에 거친 도로를 유연하게 달리는 ATB의 감성을 담았습니다. 루비워크샵에서 가장 많이 찾는 미니벨로 중 하나입니다.",
+  "desc": "작고 단단한 미니벨로의 민첩함에 ATB의 쓰임새를 더한 뉴트리노가 2세대로 바뀌었습니다. 스루액슬과 더 넓은 타이어 클리어런스, 헤드튜브 캐리어 마운트로 짐을 싣고 더 멀리 갑니다.",
   "stats": [
    {
     "k": "프레임셋",
     "cur": "KRW",
-    "v": "1,925,000<sup>1</sup>"
+    "v": "1,790,000<sup>1</sup>"
    },
    {
     "k": "휠",
@@ -49,56 +55,90 @@
    },
    {
     "k": "최대 타이어",
-    "v": "2.3″, 펜더 포함"
+    "v": "2.5″, 펜더 시 2.3″"
    },
    {
-    "k": "소재",
-    "v": "4130 크로몰리"
+    "k": "액슬",
+    "v": "12mm 스루액슬"
    }
   ]
  },
- "band": "벨로오렌지 뉴트리노는 2세대 출시가 예정되어 있습니다. 입고 일정과 컬러는 루비워크샵에 문의해 주세요.",
+ "band": "2세대 뉴트리노가 바하마 옐로우 컬러로 새로 나왔습니다. 사이즈별 입고 일정은 루비워크샵에 문의해 주세요.",
  "statement": {
   "eyebrow": "Maryland, USA",
   "title": "Small bike, big fun.",
-  "sub": "미니벨로 애호가의 전천후 어드벤처 입문.",
-  "desc": "뉴트리노는 미국 메릴랜드의 클래식 투어링 브랜드 벨로오렌지가 만든 미니벨로입니다. 도시의 일상과 대중교통을 섞은 이동, 여행까지 한 대로 소화하도록 설계했고, 작지만 일반 자전거처럼 자연스럽게 타도록 지오메트리를 다듬었습니다.",
+  "sub": "작은 바퀴, 더 넓어진 쓰임새.",
+  "desc": "2019년 처음 나온 뉴트리노가 처음으로 크게 바뀌었습니다. 골목을 파고드는 민첩함과 작게 싣고 다니는 편리함은 그대로 두고, 라이더 피드백을 반영해 지오메트리를 다듬어 더 많은 체형에 맞도록 했습니다. 출퇴근과 대중교통을 섞은 이동, 짐을 싣는 여행, 싱글트랙을 달리는 미니 MTB 빌드까지 한 대로 소화합니다.",
   "img": {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/24c5d6b097104.jpg",
-   "alt": "에드센 커피 랙을 단 뉴트리노 전면부"
+   "src": "https://velo-orange.com/cdn/shop/files/Philly-Bike-Expo-2026-Bikes-Booths-and-Builders-Part-1_49_1800x.jpg",
+   "alt": "뉴트리노 2세대로 윌리를 하는 라이더",
+   "w": 1800,
+   "h": 1200
   }
  },
  "highlights": {
-  "title": "Neutrino every day",
-  "sub": "작지만, 일반 자전거처럼.",
+  "title": "What's new",
+  "sub": "2세대에서 달라진 점.",
   "rows": [
    {
-    "t": "20″ BMX Wheels",
-    "s": "20인치 BMX 휠",
-    "desc": "406 규격의 BMX 휠을 씁니다. 좋은 림과 타이어를 구하기 쉽고, 튼튼합니다.",
+    "t": "12mm Thru-Axles",
+    "s": "스루액슬, 슬라이딩 드롭아웃",
+    "desc": "앞 12×100mm, 뒤 12×142mm 스루액슬로 바뀌었습니다. 리어는 슬라이딩 드롭아웃이라 기어 변속, 싱글스피드, 내장기어 허브를 모두 쓸 수 있습니다.",
+    "more": "드롭아웃 위치에 따라 체인스테이 길이를 사이즈별로 20mm 범위에서 조절할 수 있습니다. 1세대(앞 100mm, 뒤 135mm QR)와는 허브 규격이 달라 휠을 함께 쓸 수 없습니다.",
     "img": {
-     "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/824bcc2acdd9c.jpg",
-     "alt": "Velocity Cliffhanger 406 림"
+     "src": "https://velo-orange.com/cdn/shop/files/DSC05612_1800x.jpg",
+     "alt": "12mm 스루액슬 슬라이딩 드롭아웃과 포스트 마운트 디스크 브레이크 자리",
+     "w": 1800,
+     "h": 1800
     }
    },
    {
-    "t": "2.3″ with Fenders",
-    "s": "펜더를 달고도 2.3인치",
-    "desc": "펜더를 달고도 2.3인치 타이어가 들어갑니다. 비포장에서는 굵게, 도심에서는 슬릭하게 쓸 수 있습니다.",
+    "t": "Head Tube Carrier Mount",
+    "s": "헤드튜브 캐리어 마운트",
+    "desc": "헤드튜브 앞에 캐리어 블록 마운트를 더했습니다. 브롬톤 블록 방식과 맞아 쓰던 브롬톤 가방을 그대로 달 수 있고, 벨로오렌지가 준비 중인 캐리어 제품과도 호환됩니다.",
     "img": {
-     "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/a95509547ac4c.jpg",
-     "alt": "그로우택 이퀄 기계식 디스크 캘리퍼"
+     "src": "https://velo-orange.com/cdn/shop/files/Philly-Bike-Expo-2026-Bikes-Booths-and-Builders-Part-1_44_1800x.jpg",
+     "alt": "헤드튜브 앞 캐리어 블록 마운트와 헤드 배지",
+     "w": 1200,
+     "h": 1800
     }
    },
    {
-    "t": "Rubi Workshop Build",
-    "s": "루비워크샵 커스텀 빌드",
-    "desc": "딥 그린 프레임 위에 그로우택 캘리퍼, 울프투스 헤드셋, MKS 오로라 페달을 퍼플로 맞추고, 블랙 그라놀라 바와 올블랙 휠셋으로 무게감을 잡은 빌드입니다.",
-    "more": "프릭션 드라이브트레인에 다이아콤페 ENE 썸시프터와 폴 베이비 그루비 배럴 어드저스터를 더했고, 시마노 아세라 디레일러와 36T 와이드 스프라켓으로 기어비를 넓혔습니다.",
+    "t": "2.5″ Clearance",
+    "s": "최대 2.5인치 타이어",
+    "desc": "펜더 없이 20×2.5인치, 펜더를 달고도 2.3인치 타이어가 들어갑니다. 도심에서는 슬릭하게, 비포장에서는 굵게 씁니다.",
     "img": {
-     "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/6281da84d9488.jpg",
-     "alt": "Velo Orange Granola Bar"
+     "src": "https://velo-orange.com/cdn/shop/files/DSC05585_1800x.jpg",
+     "alt": "굵은 20인치 타이어가 들어간 뉴트리노 2세대 리어 트라이앵글",
+     "w": 1800,
+     "h": 1200
     }
+   }
+  ]
+ },
+ "figures": {
+  "title": "Neutrino Gen 2",
+  "sub": "숫자로 보는 뉴트리노 2세대",
+  "items": [
+   {
+    "big": "12",
+    "unit": "mm",
+    "k": "앞 100mm, 뒤 142mm 스루액슬"
+   },
+   {
+    "big": "2.5",
+    "unit": "″",
+    "k": "펜더 없이 들어가는 최대 타이어, 펜더 장착 시 2.3″"
+   },
+   {
+    "big": "47",
+    "unit": "mm",
+    "k": "그래블 체인라인, 체인링 최대 48T"
+   },
+   {
+    "big": "3",
+    "unit": "사이즈",
+    "k": "권장 신장 147~193cm, S · M/L · XL"
    }
   ]
  },
@@ -107,49 +147,51 @@
   "sub": "프레임셋의 기본기.",
   "items": [
    {
-    "t": "4130 Chromoly",
-    "s": "더블 버티드 크로몰리",
-    "d": "프레임과 포크 모두 4130 더블 버티드 크로몰리로 만들고, 펜더를 달 수 있습니다."
+    "t": "Butted Chromoly",
+    "s": "더블·트리플 버티드 크로몰리",
+    "d": "프레임과 포크 모두 열처리한 더블·트리플 버티드 크로몰리로 만들었습니다. 메인 트라이앵글은 1세대보다 가벼운 튜빙을 씁니다."
    },
    {
-    "t": "Internal Routing",
-    "s": "내부 라우팅",
-    "d": "리어 브레이크 하우징과 드로퍼 포스트를 프레임 안으로 지나가게 할 수 있습니다."
+    "t": "BMX-Inspired Fork",
+    "s": "컨스트럭터 BMX 포크",
+    "d": "내부 트리플 버티드 블레이드와 워터젯 드롭아웃으로 가벼워졌고, 양쪽 쓰리팩 마운트와 랙 브레이즈온, 크라운 아래 펜더 보스로 짐을 싣습니다."
    },
    {
-    "t": "1x Recommended",
-    "s": "1x 구성 권장",
-    "d": "더블 크랭크도 쓸 수 있지만 전용 앞변속기가 필요해, 벨로오렌지는 단순한 1x 구성을 권장합니다."
+    "t": "Mounts Everywhere",
+    "s": "곳곳의 마운트",
+    "d": "시트튜브와 다운튜브 보틀 마운트, 다운튜브 아래 쓰리팩, 탑튜브 백 마운트, 리어 랙과 펜더 아일렛을 갖췄습니다."
    },
    {
-    "t": "Rackless Rear",
-    "s": "리어는 랙 없는 가방",
-    "d": "체인스테이가 짧아 리어 랙에 패니어를 달면 발뒤꿈치가 닿을 수 있습니다. 랙 없이 다는 리어백을 권장합니다."
+    "t": "Dropper Ready",
+    "s": "드로퍼 내부 라우팅",
+    "d": "31.6mm 시트포스트에 드로퍼를 시트튜브 안으로 지나가게 할 수 있습니다. 나머지 케이블은 다운튜브를 따라 외부로 지나 정비가 쉽습니다."
    }
   ]
  },
  "configure": {
   "eyebrow": "Rubi Workshop Build",
-  "title": "Neutrino Green",
-  "sub": "루비워크샵 커스텀 빌드 예시",
-  "desc": "모든 부품은 상담을 통해 바꿀 수 있습니다.",
-  "cta": "이 빌드로 상담하기",
+  "title": "Build Guide",
+  "sub": "2세대 규격에 맞춘 빌드 가이드",
+  "desc": "루비워크샵 취급 브랜드 중심의 구성 예입니다. 모든 부품은 상담을 통해 바꿀 수 있습니다.",
+  "cta": "이 구성으로 상담하기",
   "pkgs": [
    {
-    "eyebrow": "Cockpit",
-    "t": "콕핏",
+    "eyebrow": "Wheels",
+    "t": "휠",
     "list": [
-     "Velo Orange Granola Bar 31.8mm (Black)",
-     "Velo Orange Threadless Stem 17° / 80mm (Silver)",
-     "Wolf Tooth Echo Lock-On Grips",
-     "Spurcycle Original Bell"
+     "20″ (406) 림, 32H",
+     "앞 12×100mm / 뒤 12×142mm 스루액슬 허브",
+     "예: White Industries CLD 스루액슬 허브 + Velocity Cliffhanger 406",
+     "타이어 최대 2.5″ (펜더 장착 시 2.3″)"
     ]
    },
    {
     "eyebrow": "Brake",
     "t": "브레이크",
     "list": [
-     "Growtac Equal 기계식 디스크 캘리퍼 (Purple)",
+     "디스크 전용, 앞 IS · 뒤 포스트 마운트",
+     "로터 160mm 권장",
+     "Growtac Equal 기계식 디스크 캘리퍼",
      "Paul Component Canti Lever"
     ]
    },
@@ -157,62 +199,204 @@
     "eyebrow": "Drivetrain",
     "t": "구동계",
     "list": [
-     "White Industries G30 Crank Arms 165mm",
-     "다이아콤페 ENE 썸시프터 (프릭션)",
-     "시마노 아세라 디레일러, 36T 와이드 스프라켓",
-     "MKS Aurora 페달 (Purple-Silver)"
+     "1x 권장, 체인라인 47mm, 체인링 최대 48T",
+     "Velo Orange Gravel Crank (BB 113mm), Shimano GRX, Microshift Sword 호환",
+     "슬라이딩 드롭아웃으로 싱글스피드, 내장기어 허브 가능",
+     "MKS 페달"
     ]
    },
    {
-    "eyebrow": "Wheels & More",
-    "t": "휠, 기타",
+    "eyebrow": "Cockpit & Carry",
+    "t": "콕핏, 짐",
     "list": [
-     "White Industries CLD Hub (Black, 32H)",
-     "Velocity Cliffhanger 406 (Black, 32H)",
-     "Wolf Tooth Performance Headset EC34 (Purple)",
-     "Edsen Coffee Rack (Black)"
+     "1-1/8″ 스레드리스 포크, Wolf Tooth 헤드셋",
+     "31.6mm 시트포스트 또는 드로퍼",
+     "헤드튜브 캐리어 블록에 브롬톤 가방",
+     "Spurcycle 벨, Wolf Tooth 그립"
     ]
    }
   ]
  },
+ "geometry": {
+  "title": "Find your size",
+  "sub": "지오메트리",
+  "unit": "단위 mm, 각도 °",
+  "sizes": [
+   "S",
+   "M/L",
+   "XL"
+  ],
+  "rows": [
+   [
+    "권장 신장",
+    "147~168cm",
+    "168~183cm",
+    "183~193cm"
+   ],
+   [
+    "스탠드오버",
+    "653",
+    "711",
+    "761"
+   ],
+   [
+    "스택",
+    "450",
+    "507",
+    "545"
+   ],
+   [
+    "리치",
+    "398",
+    "425",
+    "459"
+   ],
+   [
+    "탑튜브 길이",
+    "540",
+    "580",
+    "620"
+   ],
+   [
+    "싯튜브 길이",
+    "360",
+    "420",
+    "480"
+   ],
+   [
+    "헤드 앵글",
+    "71",
+    "71",
+    "71"
+   ],
+   [
+    "헤드튜브 길이",
+    "180",
+    "240",
+    "280"
+   ],
+   [
+    "싯튜브 앵글",
+    "72.5",
+    "73",
+    "73.5"
+   ],
+   [
+    "체인스테이 길이",
+    "370~390",
+    "390~410",
+    "410~430"
+   ],
+   [
+    "BB 라이즈",
+    "30",
+    "30",
+    "30"
+   ],
+   [
+    "포크 길이",
+    "325",
+    "325",
+    "325"
+   ],
+   [
+    "포크 오프셋",
+    "25",
+    "25",
+    "25"
+   ],
+   [
+    "프런트 센터",
+    "591",
+    "637",
+    "684"
+   ],
+   [
+    "휠베이스",
+    "959",
+    "1025",
+    "1092"
+   ]
+  ],
+  "note": "벨로오렌지 공개 지오메트리 기준입니다. 권장 신장은 피트·인치 값을 cm로 환산했고, 체인스테이 길이는 슬라이딩 드롭아웃 위치에 따라 달라집니다. BB 라이즈는 BB가 휠 축보다 높은 값입니다."
+ },
  "gallery": [
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/1ebc6c532d869.jpg",
-   "alt": "벨로오렌지 뉴트리노 그린 커스텀 빌드"
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05590_1800x.jpg",
+   "alt": "녹슨 컨테이너 앞에 선 뉴트리노 2세대 완성차, 프런트 바스켓과 탑튜브 백",
+   "w": 1800,
+   "h": 1800,
+   "pos": "50% 62%"
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/ebf070c564648.jpg",
-   "alt": "Paul Component Canti Lever"
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05595_1800x.jpg",
+   "alt": "프런트 바스켓과 가죽 안장을 단 뉴트리노 2세대 빌드",
+   "w": 1800,
+   "h": 1800
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/adaff661a9adf.jpg",
-   "alt": "Wolf Tooth Performance Headset (Purple)"
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05592_1800x.jpg",
+   "alt": "업라이트 핸들바와 가죽 안장을 단 뉴트리노 2세대 측면",
+   "w": 1800,
+   "h": 1800
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/82a6c734c14b8.jpg",
-   "alt": "White Industries CLD Hub"
+   "src": "https://velo-orange.com/cdn/shop/files/profile_2c1078a1-8224-45a5-b67f-3d1049e5a007_1800x.jpg",
+   "alt": "벨로오렌지 뉴트리노 2세대 바하마 옐로우 프레임셋 측면",
+   "w": 1800,
+   "h": 1800
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/6a58110dabaa5.jpg",
-   "alt": "White Industries G30 Crank Arms"
+   "src": "https://velo-orange.com/cdn/shop/files/front_quarter_dc3341c3-ca04-4ecd-84e5-25135d919863_1800x.jpg",
+   "alt": "뉴트리노 2세대 프레임셋 전면 사선, BMX 스타일 포크",
+   "w": 1800,
+   "h": 1800
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/479d7e3ef75fc.jpg",
-   "alt": "MKS Aurora 페달"
+   "src": "https://velo-orange.com/cdn/shop/files/rearquarter_1800x.jpg",
+   "alt": "뉴트리노 2세대 프레임셋 후면 사선, 슬라이딩 드롭아웃",
+   "w": 1800,
+   "h": 1800
   },
   {
-   "src": "https://cdn.imweb.me/upload/S20200311e09de2572a4ce/24c5d6b097104.jpg",
-   "alt": "Edsen Coffee Rack"
+   "src": "https://velo-orange.com/cdn/shop/files/nds_1800x.jpg",
+   "alt": "뉴트리노 2세대 프레임셋 비구동측",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05612_1800x.jpg",
+   "alt": "12mm 스루액슬 슬라이딩 드롭아웃과 포스트 마운트 디스크 브레이크 자리",
+   "w": 1800,
+   "h": 1800
+  },
+  {
+   "src": "https://velo-orange.com/cdn/shop/files/Philly-Bike-Expo-2026-Bikes-Booths-and-Builders-Part-1_44_1800x.jpg",
+   "alt": "헤드튜브 앞 캐리어 블록 마운트와 헤드 배지",
+   "w": 1200,
+   "h": 1800
+  },
+  {
+   "src": "https://velo-orange.com/cdn/shop/files/DSC05585_1800x.jpg",
+   "alt": "굵은 20인치 타이어가 들어간 뉴트리노 2세대 리어 트라이앵글",
+   "w": 1800,
+   "h": 1200
+  },
+  {
+   "src": "https://velo-orange.com/cdn/shop/files/Philly-Bike-Expo-2026-Bikes-Booths-and-Builders-Part-1_49_1800x.jpg",
+   "alt": "뉴트리노 2세대로 윌리를 하는 라이더",
+   "w": 1800,
+   "h": 1200
   }
  ],
  "standard": [
   {
    "t": "사이즈 상담",
-   "body": "뉴트리노는 세 가지 사이즈로 나오며, 일반 자전거보다 조금 작게 잡힌 사이징입니다. 정확한 사이즈는 루비워크샵 피팅 상담으로 안내해 드립니다."
+   "body": "뉴트리노 2세대는 S, M/L, XL 세 가지 사이즈로 나옵니다. 벨로오렌지 기준 권장 신장은 S 147~168cm, M/L 168~183cm, XL 183~193cm이며, 정확한 사이즈는 루비워크샵 피팅 상담으로 안내해 드립니다."
   },
   {
    "t": "빌드 상담",
-   "body": "루비워크샵은 프레임셋을 기준으로 핸들바와 구동계, 랙과 가방까지 일상에 맞는 한 대로 빌드합니다."
+   "body": "루비워크샵은 프레임셋을 기준으로 휠과 구동계, 캐리어와 가방까지 일상에 맞는 한 대로 빌드합니다. 1세대 뉴트리노의 부품을 옮기실 때는 허브 규격(QR에서 스루액슬로)이 달라진 점을 함께 확인해 드립니다."
   },
   {
    "t": "보증",
@@ -226,8 +410,12 @@
  "specs": {
   "rows": [
    [
-    "프레임 · 포크",
-    "4130 더블 버티드 크로몰리, 펜더 장착 가능"
+    "프레임",
+    "더블·트리플 버티드 크로몰리, 열처리"
+   ],
+   [
+    "포크",
+    "크로몰리 BMX 스타일 컨스트럭터 포크, 1-1/8″ 스레드리스, 쓰리팩 · 랙 · 펜더 마운트"
    ],
    [
     "휠",
@@ -235,35 +423,51 @@
    ],
    [
     "최대 타이어",
-    "20 x 2.3″ (펜더 장착 시)"
+    "20×2.5″ (펜더 장착 시 2.3″)"
    ],
    [
-    "허브 규격",
-    "앞 100mm QR / 뒤 135mm QR"
+    "액슬",
+    "앞 12×100mm / 뒤 12×142mm 스루액슬, 리어 슬라이딩 드롭아웃"
+   ],
+   [
+    "브레이크",
+    "디스크, 앞 IS · 뒤 포스트 마운트, 로터 160mm 권장"
    ],
    [
     "바텀브라켓",
-    "68mm 스레드"
+    "68mm 영국식(BSA) 스레드"
    ],
    [
     "시트포스트",
-    "31.6mm, 드로퍼 내부 라우팅"
+    "31.6mm, 시트 클램프 35.0mm 포함"
+   ],
+   [
+    "구동계",
+    "1x 권장, 체인라인 47mm, 체인링 최대 48T, 앞변속기 클램프 35.0mm"
    ],
    [
     "라우팅",
-    "리어 브레이크 내부 라우팅"
+    "다운튜브 외부, 시트튜브 드로퍼 내부 라우팅"
+   ],
+   [
+    "마운트",
+    "보틀 2 + 다운튜브 아래 쓰리팩, 탑튜브 백, 헤드튜브 캐리어 블록, 리어 랙 · 펜더"
    ],
    [
     "사이즈",
-    "3가지"
+    "S / M/L / XL"
+   ],
+   [
+    "컬러",
+    "Bahama Yellow (바하마 옐로우)"
    ]
   ],
   "priceSup": "<sup>1</sup>",
   "prices": [
    {
     "eyebrow": "Frameset",
-    "v": "1,925,000",
-    "unit": "원부터",
+    "v": "1,790,000",
+    "unit": "원",
     "note": "프레임, 포크"
    }
   ]
@@ -279,15 +483,15 @@
    {
     "k": "프레임셋",
     "cur": "KRW",
-    "v": "1,925,000<sup>1</sup>"
-   },
-   {
-    "k": "휠",
-    "v": "20″ (406)"
+    "v": "1,790,000<sup>1</sup>"
    },
    {
     "k": "최대 타이어",
-    "v": "2.3″"
+    "v": "2.5″"
+   },
+   {
+    "k": "액슬",
+    "v": "12mm 스루액슬"
    },
    {
     "k": "사이즈",
@@ -297,16 +501,16 @@
  },
  "links": [
   {
-   "label": "뉴트리노 룩북",
+   "label": "1세대 뉴트리노 룩북",
    "href": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175340280&t=board"
   }
  ],
  "notes": {
   "ol": [
-   "표기 가격은 프레임셋 시작 가격입니다. 완성차 가격은 빌드 구성에 따라 달라지며, 상담에서 견적을 안내해 드립니다."
+   "표기 가격은 프레임셋(프레임, 포크) 가격입니다. 완성차 가격은 빌드 구성에 따라 달라지며, 상담에서 견적을 안내해 드립니다."
   ],
   "ul": [
-   "2세대 뉴트리노의 사양은 출시 후 달라질 수 있습니다.",
+   "사양과 지오메트리는 벨로오렌지 공개 자료 기준입니다.",
    "이미지는 이해를 돕기 위한 것으로 실제 출고 사양과 다를 수 있습니다. 사양과 가격은 사전 예고 없이 바뀔 수 있습니다."
   ]
  },

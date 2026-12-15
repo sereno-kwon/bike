@@ -103,7 +103,7 @@
       "link": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175340280&t=board",
       "linkLabel": "룩북 보기",
       "models": [
-        {"slug": "neutrino", "name": "Neutrino", "ko": "뉴트리노", "cat": ["Mini Velo", "ATB"], "badge": "2세대 출시 예정", "summary": "작고 단단한 미니벨로로 즐기는 전천후 어드벤처.", "price": "프레임셋 1,925,000원부터", "url": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175340280&t=board"}
+        {"slug": "neutrino", "name": "Neutrino", "ko": "뉴트리노", "cat": ["Mini Velo", "ATB"], "badge": "New", "summary": "12mm 스루액슬과 2.5인치 타이어로 돌아온 2세대 ATB 미니벨로.", "price": "프레임셋 1,790,000원", "url": "https://rubiworkshop.com/lookbook/?bmode=view&idx=175340280&t=board"}
       ]
     }
   ]
