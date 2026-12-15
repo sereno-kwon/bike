@@ -49,7 +49,7 @@ tools/promotion_page.py 프로모션 페이지 템플릿 (빌드 크레딧 설�
 
 - 섹션은 hero, band, statement, highlights, figures, quote, technology, configure, geometry, process, gallery, standard, specs, more, close, notes 순서입니다. hero와 specs 말고는 키를 빼면 그 섹션이 나오지 않습니다. 각 키의 형식은 `tools/model_page.py` 머리말과 `data/pages/archetype.json`을 보면 됩니다.
 - technology 항목에 `x`, `y`(사진 기준 %)가 모두 있으면 사진 위 핫스팟이 생기고, 없으면 설명 목록만 나옵니다. 현재 핫스팟은 아키타입과 SST WIDE에만 있습니다.
-- more(다른 모델 카드)는 같은 브랜드 모델을 먼저, 모자라면 다음 브랜드 모델로 자동 채웁니다.
+- more(다른 모델 카드)는 같은 브랜드 모델을 먼저, 모자라면 다음 브랜드 모델로 자동 채웁니다. `more.slugs`에 slug 목록을 넣으면 그 모델들을 그 순서로 보여줍니다(예: 뉴트리노).
 - 새 모델은 `data/models.json`에 모델을 넣고 같은 slug로 `data/pages/<slug>.json`을 만든 뒤 빌드하면, 메인 라인업 링크, sitemap.xml, 404 주소 목록까지 함께 반영됩니다.
 - 사진은 `images/<slug>/`에 1920px 이하, JPG 80% 안팎으로 줄여 넣습니다. 몰튼은 몰튼 UK CDN, SST WIDE·뉴트리노는 아임웹 CDN 사진을 주소로 불러옵니다.
 

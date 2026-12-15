@@ -155,6 +155,10 @@ def more_items(p, brands, pages):
     ids = [b["id"] for b in brands]
     start = ids.index(p["brand"]) if p["brand"] in ids else 0
     others.sort(key=lambda bm: (ids.index(bm[0]["id"]) - start - 1) % len(ids))
+    picks = p.get("more", {}).get("slugs")
+    if picks:  # data/pages/<slug>.json 의 more.slugs 로 카드 순서를 직접 지정
+        pool = {m["slug"]: (b, m) for b, m in flat}
+        same, others = [pool[s] for s in picks if s in pool], []
     out = []
     for b, m in same + others:
         q = pages.get(m["slug"])

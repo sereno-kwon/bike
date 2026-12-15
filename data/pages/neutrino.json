@@ -475,7 +475,12 @@
  "more": {
   "eyebrow": "More Small Wheels",
   "title": "작은 바퀴의 다른 선택.",
-  "sub": "다른 모델."
+  "sub": "다른 모델.",
+  "slugs": [
+   "stupid-tourist",
+   "sst-wide",
+   "tsr"
+  ]
  },
  "close": {
   "sub": "빌드는 루비워크샵에서 함께 정합니다.",
