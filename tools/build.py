@@ -9,6 +9,7 @@ data/models.json 하나를 원본으로 삼아 아래를 다시 씁니다.
 
   - <slug>/index.html (data/pages/<slug>.json 이 있는 모델마다, tools/model_page.py 템플릿)
   - 404.html 의 모델 주소 목록
+  - en/, ja/, zh/ 아래 같은 구조의 번역 페이지 (data/i18n/<lang>.json, tools/i18n.py)
   - promotion/index.html, index.html 의 <!-- build:promo --> 안내 띠 (data/promotion.json, tools/promotion_page.py)
 
 사용법: python3 tools/build.py          # 다시 쓰기
@@ -22,6 +23,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import i18n  # noqa: E402
 import model_page  # noqa: E402
 import promotion_page  # noqa: E402
 
@@ -119,16 +121,44 @@ def replace_block(text, name, body):
 
 
 def sitemap(brands, today, promo=None):
-    urls = [SITE + "/"]
+    paths = ["/"]
     if promo and promo.get("active"):
-        urls.append(SITE + "/promotion/")
+        paths.append("/promotion/")
     for b in brands:
         for m in b["models"]:
             if m.get("page"):
-                urls.append(SITE + m["url"])
-    rows = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n  </url>" for u in urls)
+                paths.append(m["url"])
+
+    def row(lang, path):
+        alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{v["hreflang"]}" href="{SITE}{i18n.url_for(k, path)}"/>'
+                      for k, v in i18n.LANGS.items())
+        alt += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path}"/>'
+        return f"  <url>\n    <loc>{SITE}{i18n.url_for(lang, path)}</loc>{alt}\n    <lastmod>{today}</lastmod>\n  </url>"
+
+    rows = "\n".join(row(lang, path) for lang in i18n.LANGS for path in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + rows + "\n</urlset>\n")
+
+
+def translate_all(outputs):
+    """한국어 페이지마다 언어 메뉴와 hreflang을 넣고, 같은 내용의 /en/, /ja/, /zh/ 페이지를 만듭니다."""
+    missing = {}
+    for f, doc in list(outputs.items()):
+        rel = f.parent.relative_to(ROOT).as_posix()
+        path = "/" if rel == "." else f"/{rel}/"
+        outputs[f] = i18n.decorate(doc, path)
+        for lang in i18n.LANGS:
+            if lang == "ko":
+                continue
+            tr = i18n.Translator(lang, TABLES.setdefault(lang, i18n.load(lang)))
+            outputs[ROOT / lang / path.strip("/") / "index.html"] = i18n.translate(doc, path, tr)
+            for s in tr.missing:
+                missing.setdefault(s, []).append(lang)
+    return missing
+
+
+TABLES = {}
 
 
 def load_pages():
@@ -195,6 +225,7 @@ def main():
     new_index = replace_block(new_index, "itemlist", itemlist(brands))
     new_index = replace_block(new_index, "promo", "  " + (promotion_page.band_for_index(promo) if promo else "") + "\n  ")
     outputs[index_path] = new_index
+    missing = translate_all(outputs)
 
     p404 = ROOT / "404.html"
     old404 = p404.read_text(encoding="utf-8")
@@ -211,6 +242,11 @@ def main():
     if changed or new_sm != old_sm:
         new_sm = sitemap(brands, datetime.date.today().isoformat(), promo)
     outputs[sm_path] = new_sm
+
+    if missing:
+        print(f"번역이 없는 문구 {len(missing)}개 (해당 언어 페이지에 한국어로 남습니다. data/i18n/ 에 추가하세요):")
+        for text, langs in missing.items():
+            print(f"  [{', '.join(langs)}] {text}")
 
     stale = [f for f, t in outputs.items() if (not f.exists()) or f.read_text(encoding="utf-8") != t]
     if check:

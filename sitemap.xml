@@ -1,115 +1,1011 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bike.rubiworkshop.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/promotion/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/promotion/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/archetype/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archetype/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/panterra/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/panterra/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/archangel/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archangel/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ouray/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ouray/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/taos/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/taos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/taos/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/taos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/taos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/taos/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/crow/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/crow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/crow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/crow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/crow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/crow/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/the-hall-se/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/sst-wide/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/tsr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/tsr/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/xtb/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/xtb/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ns-safari/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ns-rapide/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ns-double-pylon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ns-speed/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/speed/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/speed/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/ns-marathon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/am-gt/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/jubilee/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/am-speed/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/evasion/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/evasion/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/bombora/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/bombora/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/stupid-tourist/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/straggler/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/straggler/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/preamble/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/preamble/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/disc-trucker/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bike.rubiworkshop.com/neutrino/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/promotion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/promotion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/archetype/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archetype/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/panterra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/panterra/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/archangel/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archangel/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ouray/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ouray/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/taos/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/taos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/taos/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/taos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/taos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/taos/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/crow/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/crow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/crow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/crow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/crow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/crow/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/the-hall-se/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/sst-wide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/tsr/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/tsr/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/xtb/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/xtb/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ns-safari/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ns-rapide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ns-double-pylon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ns-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/ns-marathon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/am-gt/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/jubilee/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/am-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/evasion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/evasion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/bombora/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/bombora/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/stupid-tourist/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/straggler/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/straggler/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/preamble/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/preamble/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/disc-trucker/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/en/neutrino/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/promotion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/promotion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/archetype/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archetype/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/panterra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/panterra/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/archangel/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archangel/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ouray/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ouray/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/taos/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/taos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/taos/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/taos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/taos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/taos/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/crow/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/crow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/crow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/crow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/crow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/crow/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/the-hall-se/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/sst-wide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/tsr/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/tsr/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/xtb/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/xtb/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ns-safari/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ns-rapide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ns-double-pylon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ns-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/ns-marathon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/am-gt/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/jubilee/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/am-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/evasion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/evasion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/bombora/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/bombora/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/stupid-tourist/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/straggler/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/straggler/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/preamble/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/preamble/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/disc-trucker/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/ja/neutrino/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/promotion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/promotion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/promotion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/archetype/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archetype/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archetype/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/panterra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/panterra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/panterra/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/archangel/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/archangel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/archangel/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ouray/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ouray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ouray/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/taos/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/taos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/taos/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/taos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/taos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/taos/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/crow/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/crow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/crow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/crow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/crow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/crow/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/the-hall-se/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/the-hall-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/the-hall-se/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/sst-wide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/sst-wide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/sst-wide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/tsr/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/tsr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/tsr/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/xtb/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/xtb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/xtb/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ns-safari/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-safari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-safari/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ns-rapide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-rapide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-rapide/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ns-double-pylon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-double-pylon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-double-pylon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ns-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/ns-marathon/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/ns-marathon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/ns-marathon/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/am-gt/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-gt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-gt/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/jubilee/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/jubilee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/jubilee/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/am-speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/am-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/am-speed/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/evasion/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/evasion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/evasion/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/bombora/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/bombora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/bombora/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/stupid-tourist/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/stupid-tourist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/stupid-tourist/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/straggler/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/straggler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/straggler/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/preamble/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/preamble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/preamble/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/disc-trucker/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/disc-trucker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/disc-trucker/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bike.rubiworkshop.com/zh/neutrino/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bike.rubiworkshop.com/en/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bike.rubiworkshop.com/ja/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bike.rubiworkshop.com/zh/neutrino/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bike.rubiworkshop.com/neutrino/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

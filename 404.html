@@ -7,11 +7,26 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
-/* /Archetype, /archetype.html 같은 주소를 /archetype/ 으로 보냅니다 */
+/* /Archetype, /archetype.html 같은 주소를 /archetype/ 으로 보냅니다. /en/Archetype 처럼 언어 주소도 같습니다 */
 (function(){
   var p = location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '');
   var pages = ['/am-gt', '/am-speed', '/archangel', '/archetype', '/bombora', '/crow', '/disc-trucker', '/evasion', '/jubilee', '/neutrino', '/ns-double-pylon', '/ns-marathon', '/ns-rapide', '/ns-safari', '/ns-speed', '/ouray', '/panterra', '/preamble', '/promotion', '/speed', '/sst-wide', '/straggler', '/stupid-tourist', '/taos', '/the-hall-se', '/tsr', '/xtb'];
-  if (pages.indexOf(p) > -1 && location.pathname !== p + '/') location.replace(p + '/' + location.hash);
+  var m = p.match(/^\/(en|ja|zh)(?=\/|$)/), lang = m ? m[1] : '', rest = lang ? p.slice(3) : p;
+  if ((pages.indexOf(rest) > -1 || (lang && !rest)) && location.pathname !== p + '/') return location.replace(p + '/' + location.hash);
+  if (!lang) return;
+  var T = {
+    en: ['Page not found.', 'The address has changed, or this model is not ready yet.', 'View all models', 'Book a consultation'],
+    ja: ['ページが見つかりません。', 'アドレスが変わったか、まだ準備中のモデルです。', '全モデルを見る', '相談を申し込む'],
+    zh: ['找不到页面。', '网址已变更，或该车型尚在准备中。', '查看全部车型', '预约咨询']
+  }[lang];
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+  document.addEventListener('DOMContentLoaded', function(){
+    var h = document.querySelector('h1'), a = document.querySelectorAll('.acts a');
+    document.title = T[0] + ' | Rubi Workshop Bikes';
+    h.firstChild.nodeValue = T[0]; h.querySelector('.sub').textContent = T[1];
+    a[0].textContent = T[2]; a[1].textContent = T[3];
+    a[0].href = document.querySelector('.logo').href = '/' + lang + '/';
+  });
 })();
 </script>
 </head>

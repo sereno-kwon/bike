@@ -1,6 +1,20 @@
 /* bike.rubiworkshop.com shared behaviour. Every page works without this file;
    it only adds hotspots, the part zoom viewer, gallery arrows, the active model-bar tab and GA4 events. */
 (function(){
+  /* Zoom viewer wording per page language (<html lang>) */
+  var L = {
+    en: ['Part close-up', 'Close', 'Previous part', 'Select the photo to zoom in further', 'Next part'],
+    ja: ['パーツ拡大表示', '閉じる', '前のパーツ', '写真を押すとさらに大きく見られます', '次のパーツ'],
+    zh: ['配件放大查看', '关闭', '上一个配件', '点击照片可进一步放大', '下一个配件']
+  }[document.documentElement.lang.slice(0, 2)] || ['부품 확대 보기', '닫기', '이전 부품', '사진을 누르면 더 크게 볼 수 있습니다', '다음 부품'];
+
+  /* Language menu: close on outside click or Escape, keep the current section when switching */
+  document.querySelectorAll('.lang').forEach(function(d){
+    document.addEventListener('click', function(e){ if (d.open && !d.contains(e.target)) d.open = false; });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+    d.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ a.hash = location.hash; }); });
+  });
+
   /* Hotspots: .hot[data-f][data-x][data-y] inside a plate, paired with .flist button[data-f] */
   document.querySelectorAll('[data-hotspots]').forEach(function(root){
     var hots = root.querySelectorAll('.hot'), btns = root.querySelectorAll('.flist button');
@@ -32,9 +46,9 @@
   var zroots = document.querySelectorAll('[data-zoom]');
   if (zroots.length) {
     var zv = document.createElement('div');
-    zv.className = 'zv'; zv.setAttribute('role', 'dialog'); zv.setAttribute('aria-modal', 'true'); zv.setAttribute('aria-label', '부품 확대 보기');
-    zv.innerHTML = '<button type="button" class="x" aria-label="닫기">&times;</button><div class="stage"><img alt=""></div>' +
-      '<div class="bar"><button type="button" class="pv" aria-label="이전 부품">&larr;</button><div class="cap"><span class="n"></span><span class="t"></span><span class="s"></span><span class="h">사진을 누르면 더 크게 볼 수 있습니다</span></div><button type="button" class="nx" aria-label="다음 부품">&rarr;</button></div>';
+    zv.className = 'zv'; zv.setAttribute('role', 'dialog'); zv.setAttribute('aria-modal', 'true'); zv.setAttribute('aria-label', L[0]);
+    zv.innerHTML = '<button type="button" class="x" aria-label="' + L[1] + '">&times;</button><div class="stage"><img alt=""></div>' +
+      '<div class="bar"><button type="button" class="pv" aria-label="' + L[2] + '">&larr;</button><div class="cap"><span class="n"></span><span class="t"></span><span class="s"></span><span class="h">' + L[3] + '</span></div><button type="button" class="nx" aria-label="' + L[4] + '">&rarr;</button></div>';
     document.body.appendChild(zv);
     var zimg = zv.querySelector('img'), zst = zv.querySelector('.stage'), zcap = zv.querySelector('.cap');
     var zitems = [], zi = 0, zlast = null;
@@ -107,7 +121,7 @@
 })();
 
 /* GA4 events (shared across Rubi Company brand sites). Sends nothing while GA_ID is empty.
-   section_view, consulting_click, model_click, dealer_click, social_click, image_view */
+   section_view, consulting_click, model_click, dealer_click, social_click, image_view, language_select */
 (function(){
   function track(name, params){ if (window.GA_ID && typeof gtag === 'function') gtag('event', name, params || {}); }
   function where(a){
@@ -131,6 +145,7 @@
     var t = e.target, a = t.closest && t.closest('a');
     if (a) {
       var href = a.getAttribute('href') || '';
+      if (a.hasAttribute('data-lang')) return track('language_select', { language: a.getAttribute('data-lang') });
       if (a.hasAttribute('data-consult') || /rubiworkshop\.com\/models|pf\.kakao\.com\/_NFnBj/.test(href)) return track('consulting_click', { link_location: where(a), model: document.body.getAttribute('data-model') || '' });
       if (a.closest('.models')) return track('model_click', { model: a.getAttribute('data-model') || href });
       if (/rubisupply\.com/.test(href)) return track('dealer_click', { link_location: where(a) });
